@@ -1,0 +1,17 @@
+**Project deadlines**
+
+* [1st iteration] (#) `Deadline 19 September` 
+
+* [2nd iteration] (#) `Deadline 10 October`
+
+* [3rd iteration] (#) `Deadline 7 November`
+
+* [4th iteration] (#) `5 December`
+
+**Other deadlines**
+
+* Intermediate demo day '19 October'
+* Select a project to peer-review '12 November'
+* Peer reviews due '21 November'
+* Peer-review responses due '5 December'
+* Final Demo Day '14 December'
