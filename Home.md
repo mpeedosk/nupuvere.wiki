@@ -1,12 +1,12 @@
 **Project deadlines**
 
-* [1st iteration] (#) `Deadline 19 September` 
+* [1st iteration] (https://github.com/mpeedosk/nupuvere/wiki/1st-iteration) `Deadline 19 September` 
 
-* [2nd iteration] (#) `Deadline 10 October`
+* [2nd iteration] (https://github.com/mpeedosk/nupuvere/wiki/2nd-iteration) `Deadline 10 October`
 
-* [3rd iteration] (#) `Deadline 7 November`
+* [3rd iteration] (https://github.com/mpeedosk/nupuvere/wiki/3rd-iteration) `Deadline 7 November`
 
-* [4th iteration] (#) `5 December`
+* [4th iteration] (https://github.com/mpeedosk/nupuvere/wiki/4th-iteration) `5 December`
 
 **Other deadlines**
 
