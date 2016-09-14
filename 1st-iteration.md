@@ -1,5 +1,5 @@
 * [Project vision](_Project vision)
-* [Functional requirements](Functional requirements)
+* [Functional requirements](_Functional requirements)
 * [Non-functional requirements](_Non-functional requirements)
 * [Project plan](_Project plan)
 * [Collaboration Infrastructure - VCS](_Collaboration Infrastructure - VCS)
