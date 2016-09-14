@@ -5,3 +5,5 @@
 * [Collaboration Infrastructure - VCS](_Collaboration Infrastructure - VCS)
 * [Collaboration Infrastructure - Wiki](_Collaboration Infrastructure - Wiki)
 * [Collaboration Infrastructure - Issue Tracker](_Collaboration Infrastructure - Issue Tracker) 
+
+https://docs.google.com/document/d/1_HdFBn826qDSEyej1wJl2s76mkTklu5ImnIhRNsulBw/edit#
