@@ -2,10 +2,10 @@
 
 ## 1st Iteration
 
-* Project vision
+* Project vision - [Issue](../issues/1)
   - Martin Peedosk
   - Estimate - `1 hour`
-* User stories
+* User stories [Issue](../issues/2)
   - Helbe-Laura Nikitkina
   - Estimate - `30 minutes`
 * Functional requirements
