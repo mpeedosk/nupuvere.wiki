@@ -65,6 +65,7 @@
   - Estimate - `2 hours`
 * Automated tests 
   - Helbe-Laura, Alo
+  - Estimate - `2 hours`
 * Ensure Continuous Integration is working
   - Alo Vals
   - Estimate - `2 hours (30min each week)`
