@@ -1,3 +1,30 @@
+## Communication means.
+
+* We have agreed among our team and with the customer that communication means are next.
+ - In our team communication is done using Facebook group chat, Google docs, and weekly face to face meetings.Information is also shared via e-mail, if necessary.
+ - In our team, our problems, questions and work progress are forwarded to customer by Martin Peedosk.
+ - If the customer has any problems, questions or additional information, customer communicates with Martin Peedosk and he will share them with the team.
+ - Communication between the customer and the development team is done by e-mail and Skype
+ - Additional face-to-face meeting with the customer take place when necessary, at least once in three weeks.
+ - The development team will have at least two face-to-face meetings weekly. Other communication is done via Facebook. 
+
+## Work Process
+* The customer is going to understand what we are going to build by sending them documentation of the project, explain and demo the project at face to face meetings.
+* We are going to determine that customer accepts our solutions by feedback from the meetings via e-mail and Skype communication. Solutions are presented a few days before the  deadline so that customers feedback can be applied to the solution if necessary.
+* Internal building processes
+ - Tasks can be assigned by everyone.
+ - Task will be implemented by the person who assigned it to him/herself.
+ - Testing will be done when necessary.
+ - Code will be reviewed  before each iteration deadline.
+ - Our team as a whole will be responsible for verification and validation
+
+* Changes will be published to the customer when at least the minimum of planned work is implemented.
+* We are going to gather feedback from the meetings via e-mail and Skype communication. Solutions are presented few days before the deadline so customers feedback can be applied to the solution if necessary.
+* Task is considered done when the customer has given positive feedback about the task and it marked ‘closed’ on issue tracker.
+
+
+
+
 ## Scope
 
 ### 1st Iteration
