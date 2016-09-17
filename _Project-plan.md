@@ -1,4 +1,13 @@
-## Communication means.
+## Roles
+
+|Name|Role|Main responsibilities|
+|----|----|---------------------|
+|Martin Peedosk|Project manager, developer|Full stack development,communication with client|
+|Martin Liba|Developer, Designer|Full stack development (front-end), wiki management|
+|Helbe-Laura Nikitkina|Head of the analysis process|Full stack development, documentation and wiki management, project analysis|
+|Alo Vals|Head of the testing process|Full stack development, wiki management|
+
+## Communication means
 
 * We have agreed among our team and with the customer that communication means are next.
  - In our team communication is done using Facebook group chat, Google docs, and weekly face to face meetings.Information is also shared via e-mail, if necessary.
