@@ -3,4 +3,5 @@
 * [Report](https://drive.google.com/file/d/0B_OeK8V3ZGj8eEdIandoUDZZWUE/view?ths=true)
 
 **13. September**- 14.15
-* 55min
+* 45min
+* [Report](https://drive.google.com/file/d/0B_OeK8V3ZGj8cUJ2MkVrdEg4UVU/view?usp=sharing)
