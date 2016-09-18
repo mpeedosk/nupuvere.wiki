@@ -16,7 +16,8 @@ User(Registered or unregistered)
 
 ### Functional requirements covered:
 15. User (and unregistered user) have to be able to choose exercises from different categories
-11. Registered and unregistered users have to be able to see exercises content
+11. Registered and unregistered users have to be able to see exercises content.
+
 ### Related issues:
 need to be filled
 
@@ -34,6 +35,7 @@ Registered user
 	
 
 ### Functional requirements covered:
-14. User (and unregistered user) have to be able to choose exercises from different categories
+14. User (and unregistered user) have to be able to choose exercises from different categories.
+
 ### Related issues:
 need to be filled
