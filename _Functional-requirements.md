@@ -29,6 +29,7 @@
 6. Admin has to be able to create new admin accounts
 7. Admin has to have an access to the leaderboard and see user’s email
 8. Admin has to have the ability to reset the annual leaderboard whenever it is needed
+9. Users have to be able to see annual and all-time leaderboard and their position regarding to them.
 9. The system has to allow user registration with a following information:
   1. E-mail
   2. Name
