@@ -10,6 +10,7 @@ Registered user
 4. List of exercises is displayed to the user.
 5. Users can distinguish exercises that he has solved by seeing a tick in front of the exercises that he has solved.
 	
+### Extensions – possible alternatives of the main success scenario
 
 ### Functional requirements covered:
 14. User (and unregistered user) have to be able to choose exercises from different categories.
