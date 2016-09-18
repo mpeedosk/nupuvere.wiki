@@ -14,6 +14,8 @@ User(Registered or unregistered)
 
 ### Extensions – possible alternatives of the main success scenario
 
+* Exercises matching users choices does not exist in the database and therefore user cannot solv them.
+
 ### Functional requirements covered:
 15. User (and unregistered user) have to be able to choose exercises from different categories
 11. Registered and unregistered users have to be able to see exercises content.
