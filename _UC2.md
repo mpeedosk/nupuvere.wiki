@@ -1,20 +1,30 @@
-##Use case: Registered user should sees which exercises he has solved
+##Use case: Registered user sees which exercises he has solved
 ### Preconditions:
-User has opened the webpage and logged in.
+1. User has opened homepage
+2. User has logged in
+3. User has solved at least one exercise
+
+### Postconditions: 
+1. Exercise list is displayed
+2. Exercises which user has solved are displayed as ticked
+
 ### Primary actor:
 Registered user
-### Main sucess scenario:
-1. User selects desired topic from available topics.
-2. User selects age group.
-3. User selects exercise difficulty.
-4. List of exercises is displayed to the user.
-5. Users can distinguish exercises that he has solved by seeing a tick in front of the exercises that he has solved.
+
+### Main success scenario:
+1. User selects desired topic from the main menu
+2. System displays user a drop-down menu with age selection options
+3. User selects desired age group
+4. System displays exercise difficulty selection page with a list of exercises 
+5. Users distinguishes exercises that he has solved by seeing a tick in front of the exercises that he has solved
 	
-### Extensions – possible alternatives of the main success scenario
-* Solved exercise is not ticked, because of database error.
-* Solved exercise is not visible, because the exercise has been deleted from the database.
+### Exceptions:
+User will be unable to see ticks if:
+1. Solved exercise is not ticked, because of database error
+2. Solved exercise is not visible, because the exercise has been deleted from the database
+
 ### Functional requirements covered:
-14. User (and unregistered user) have to be able to choose exercises from different categories.
+14. User (and unregistered user) have to be able to choose exercises from different categories
 
 ### Related issues:
 need to be filled
