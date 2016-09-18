@@ -1,3 +1,5 @@
-* GitHub VCS is in use
+* [GitHub VCS is in use](https://github.com/mpeedosk/nupuvere)
 * The repository is publicly visible to everyone (read-only mode)
-* The repository is created with the basic structure and the required dependencies are described.  
+* [The repository is created with the basic structure and the required dependencies are described.](https://github.com/mpeedosk/nupuvere/blob/master/README.md)
+* [Everyone has pulled the project and committed some changes](https://github.com/mpeedosk/nupuvere/commits/master)
+* [Links between commits and issues exists] (https://github.com/mpeedosk/nupuvere/commit/43a02d07e0df606151c3c30f0dcf9ec88e79a72b)
