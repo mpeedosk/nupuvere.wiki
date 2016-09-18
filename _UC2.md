@@ -27,4 +27,5 @@ User will be unable to see ticks if:
 14. User (and unregistered user) have to be able to choose exercises from different categories
 
 ### Related issues:
-need to be filled
+Create authentication system [Issue](../issues/16)
+Implement solved exercise tracking [Issue](../issues/17)
