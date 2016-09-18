@@ -28,4 +28,5 @@ User will be unable to see ticks if:
 
 ### Related issues:
 Create authentication system [Issue](../issues/16)
+
 Implement solved exercise tracking [Issue](../issues/17)
