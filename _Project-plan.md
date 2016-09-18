@@ -67,9 +67,15 @@
   - Estimate - `1.5 hours`
 
 ### 2nd Iteration
+* Setting up the test environment 
+  - Martin Peedosk
+  - Estimate - `2 hours`
 * Core application functionality
   - Team
   - Estimate - `20 hours`
+* Integrating database support
+  - Alo Vals
+  - Estimate - `4 hours'
 * Build process and deployment
   - Martin Peedosk
   - Estimate - `8 hours`
