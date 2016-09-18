@@ -44,25 +44,25 @@
 * User stories [Issue](../issues/2)
   - Helbe-Laura Nikitkina
   - Estimate - `45 minutes`
-* Functional requirements
+* Functional requirements [Issue](../issues/5)
   - Team
   - Estimate - `3 hours`
-* Non-functional requirements
+* Non-functional requirements [Issue](../issues/4)
   - Team
   - Estimate - `1 hour`
-* Project plan (without scope)
+* Project plan (without scope) [Issue](../issues/6)
   - Martin Liba
   - Estimate - `1.5 hours`
-* Scope
+* Scope [Issue](../issues/7)
   - Team
   - Estimate - `3 hours`
-* VCS setup
+* VCS setup [Issue](../issues/8)
   - Martin Peedosk
   - Estimate - `2 hours`
-* Wiki setup
+* Wiki setup [Issue](../issues/9)
   - Team
   - Estimate - `3 hours`
-* Issue tracker
+* Issue tracker [Issue](../issues/10)
   - Alo Vals
   - Estimate - `1.5 hours`
 
