@@ -28,3 +28,5 @@ User(Registered or unregistered)
 ### Related issues:
 * [Implement adding new exercises](../issues/22)
 * [Basic html view](../issues/23)
+* [home page menu structure to do](../issues/14)
+* [Add database support ](../issues/19)
