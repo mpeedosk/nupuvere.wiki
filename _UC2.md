@@ -31,3 +31,5 @@ User will be unable to see ticks if:
 * [Create authentication system](../issues/17)
 * [Implement solved exercise tracking](../issues/18)
 * [Add database support](../issues/19)
+* [basic html view](../issues/23)
+* [Enter some example exercises to database for testing purposes](../issues/13)
