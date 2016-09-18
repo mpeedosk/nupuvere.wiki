@@ -22,8 +22,9 @@ User(Registered or unregistered)
 2. If there are no exercises in a desired difficulty level, system displays a following message to the user: "No exercises in this difficulty."
 
 ### Functional requirements covered:
-15. User (and unregistered user) have to be able to choose exercises from different categories
-11. Registered and unregistered users have to be able to see exercises content.
+* 15. User (and unregistered user) have to be able to choose exercises from different categories
+* 11. Registered and unregistered users have to be able to see exercises content.
 
 ### Related issues:
-need to be filled
+* Implement adding new exercises [Issue](../issues/22)
+* Basic html view [Issue](../issues/23)
