@@ -3,7 +3,7 @@
 |Name|Role|Main responsibilities|
 |----|----|---------------------|
 |Martin Peedosk|Project manager, developer|Full stack development,communication with client|
-|Martin Liba|Developer, Designer|Full stack development (front-end), wiki management|
+|Martin Liba|Developer, Designer|Front-end developer, wiki management|
 |Helbe-Laura Nikitkina|Head of the analysis process|Full stack development, documentation and wiki management, project analysis|
 |Alo Vals|Head of the testing process|Full stack development, wiki management|
 
