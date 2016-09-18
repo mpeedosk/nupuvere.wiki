@@ -23,9 +23,7 @@ User will be unable to see ticks if:
 1. Solved exercise is not ticked, because of database error
 2. Solved exercise is not visible, because the exercise has been deleted from the database
 
-### Functional requirements covered:
-14. User (and unregistered user) have to be able to choose exercises from different categories
-
+### Functional requirements covered:User (and unregistered user) have to be able to choose exercises from different categories
 ### Related issues:
 Create authentication system [Issue](../issues/16)
 
