@@ -1,1 +1,4 @@
-sdkcnaskln
+- Issue tracker is in use
+  - [Tracker](https://github.com/mpeedosk/nupuvere/issues)
+- 2nd iteration tasks are entered
+- Issues are linked to detailed requirements
