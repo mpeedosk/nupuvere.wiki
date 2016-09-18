@@ -1,6 +1,6 @@
 # Nupuvere projekt: esimene kohtumine
-## Kuupäev: 8.september 2016 14:15
-## Asukoht: Lossi 38
+### Kuupäev: 8.september 2016 14:15
+### Asukoht: Lossi 38
 ### Kokkulepped
 15. september 14:15, Lossi 38 - Teine kohtumine 
 15. september - Paika panna üldine disain, visandid
