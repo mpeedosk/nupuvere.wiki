@@ -28,12 +28,12 @@ Pildilised/video tüüpi küsimused, mille kohta on küsimus
 Sõnalise vastuse puhul antakse tavaline tekst ja õpilane saab võrrelda ise, kas tema vastus on  õige.
 Vastused antakse, kas õige/vale. Kui vastus on vale, siis saab veel nuputada ja veel uuesti vastata, vale vastuse eest punkti ei saa. Pärast esimest valet vastust kuvatakse “Ära anna alla!! Proovi uuesti!” Kui on õige vastus, siis kuvab vastuse. Lisaks on ülesande juures nupuke “näita vastust”. Pärast vastuse vaatamist ja seejärel uuesti lahendamist ei saa enam punkti ehk süsteem jätab meelde, et nägid lahenduse ära. 
 
-### Kommentaarid või vihjed peaksid olema juures ülesannetel. See on nö vihje, et kust juurde lugeda või kust vastust otsida. 
+### Kommentaarid või vihjed.
+Kommentaarid või vihjed peaksid olema juures ülesannetel. See on nö vihje, et kust juurde lugeda või kust vastust otsida. 
 
-### Põhinupud: Kinnita vastus, näita vihjet/kommentaari, näita lahendust, edasi, tagasi
-
-### Registreerimata kasutaja saab näha küsimust, aga ei saa vastust näha ja ei saa vastata. Vihje/lisamaterjalid on talle siiski nähtaval. 
-
+### Põhinupud: 
+Kinnita vastus, näita vihjet/kommentaari, näita lahendust, edasi, tagasi
+Registreerimata kasutaja saab näha küsimust, aga ei saa vastust näha ja ei saa vastata. Vihje/lisamaterjalid on talle siiski nähtaval. 
 Lahendatud ülesandeid võiks saada peita. Süsteem annab ülesanded automaatselt - mingi loogika järgi. 1. klassi omale ei ole mõtet 12.klassi oma kuvada. Seda peab saama ka manuaalselt valida. 
 
 ### Missugust infot kogutakse registreeritud kasutajate kohta?
