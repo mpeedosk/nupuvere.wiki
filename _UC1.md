@@ -26,5 +26,5 @@ User(Registered or unregistered)
 * 11. Registered and unregistered users have to be able to see exercises content.
 
 ### Related issues:
-* Implement adding new exercises [Issue](../issues/22)
-* Basic html view [Issue](../issues/23)
+* [Implement adding new exercises](../issues/22)
+* [Basic html view](../issues/23)
