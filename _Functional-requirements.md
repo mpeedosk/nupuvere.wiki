@@ -30,21 +30,21 @@
 7. Admin has to have an access to the leaderboard and see user’s email
 8. Admin has to have the ability to reset the annual leaderboard whenever it is needed
 9. Users have to be able to see annual and all-time leaderboard and their position regarding to them.
-9. The system has to allow user registration with a following information:
+10. The system has to allow user registration with a following information:
   1. E-mail
   2. Name
   3. Username
-10. The system has to allow registred user to log in
-11. Registered and unregistered users have to be able to see exercises content
-12. Unregistered user should be unable to enter and see the answer of the exercise
-13. Registered user has to be able to solve exercises and receive points for correct answers
+11. The system has to allow registred user to log in
+12. Registered and unregistered users have to be able to see exercises content
+13. Unregistered user should be unable to enter and see the answer of the exercise
+14. Registered user has to be able to solve exercises and receive points for correct answers
   1. System has to give 1 point for each correctly solved exercise
   2. System has to display the right answer to the user after he has solved the exercise correctly
   3. In a case where the answer was incorrect system has to display the following options to the user:
     - Try Again
     - Show solution
-14. Registered user should see which exercises they have already solved
-15. User (and unregistered user) have to be able to choose exercises from different categories
+15. Registered user should see which exercises they have already solved
+16. User (and unregistered user) have to be able to choose exercises from different categories
   1. Categories should be following :
     - Math	
     - Chemistry
@@ -61,10 +61,10 @@
     - Medium
     - Hard
     - Expert
-16. User should be able to skip exercises with a “next” and/or “back” button 
-17. The system must allow registered and unregistered users to search for exercises using keywords
-18. Admin has to be able to see following statistics :
+17. User should be able to skip exercises with a “next” and/or “back” button 
+18. The system must allow registered and unregistered users to search for exercises using keywords
+19. Admin has to be able to see following statistics :
   1. How many times each exercise has been solved correctly
   2. How many times each exercise has been solved incorrectly
   3. How many attempts have made to solve the exercise
-19. Admin has to be able to export exercise content
+20. Admin has to be able to export exercise content
