@@ -35,7 +35,7 @@
   2. Name
   3. Username
 11. The system has to allow registred user to log in
-12. Registered and unregistered users have to be able to see exercises content
+12. Registered and unregistered users have to be able to see exercises content (UC1)
 13. Unregistered user should be unable to enter and see the answer of the exercise
 14. Registered user has to be able to solve exercises and receive points for correct answers
   1. System has to give 1 point for each correctly solved exercise
@@ -43,8 +43,8 @@
   3. In a case where the answer was incorrect system has to display the following options to the user:
     - Try Again
     - Show solution
-15. Registered user should see which exercises they have already solved
-16. User (and unregistered user) have to be able to choose exercises from different categories
+15. Registered user should see which exercises they have already solved (UC2)
+16. User (and unregistered user) have to be able to choose exercises from different categories (UC1, UC2)
   1. Categories should be following :
     - Math	
     - Chemistry
