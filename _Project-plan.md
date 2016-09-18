@@ -67,13 +67,13 @@
   - Estimate - `1.5 hours`
 
 ### 2nd Iteration
-* Setting up the test environment 
+* Setting up the test environment [Issue](../issues/28)
   - Martin Peedosk
   - Estimate - `2 hours`
-* Core application functionality
+* Core application functionality [Issue](../issues/16)
   - Team
   - Estimate - `20 hours`
-* Integrating database support
+* Integrating database support [Issue](../issues/19)
   - Alo Vals
   - Estimate - `4 hours'
 * Build process and deployment
@@ -82,19 +82,19 @@
 * Continuous Integration
   - Martin Peedosk
   - Estimate - `10 hours`
-* Detailed requirements
+* Detailed requirements [Issue](../issues/20)
   - Helbe-Laura Nikitkina, Alo Vals
   - Estimate - `5 hours`
-* UI wireframes/mockups
+* UI wireframes/mockups [Issue](../issues/24)
   - Team
   - Estimate - `4 hours`
-* Scope
+* Scope [Issue](../issues/25)
   - Martin Liba, Alo Vals
   - Estimate - `3 hours`
-* Release notes
+* Release notes [Issue](../issues/27)
   - Helbe-Laura Nikitkina
   - Estimate - `3 hours`
-* Ensure Collaboration infrastructure is working
+* Ensure Collaboration infrastructure is working 
   - Martin Liba
   - Estimate - `1.5 hours (30min each week)`
 
