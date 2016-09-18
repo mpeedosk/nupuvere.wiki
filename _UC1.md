@@ -1,4 +1,3 @@
-# Use cases
 
 ## Use case: User can choose exercise.
 ### Preconditions:
