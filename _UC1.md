@@ -11,7 +11,8 @@ User(Registered or unregistered)
 3. User selects exercise difficulty.
 4. User selects exercise from the list, that is done  based on his previous choices.
 5. Exercise is displayed to the user.
-	
+
+### Extensions – possible alternatives of the main success scenario
 
 ### Functional requirements covered:
 15. User (and unregistered user) have to be able to choose exercises from different categories
