@@ -5,6 +5,4 @@
 * [Use cases](_Use case)
 * [Collaboration Infrastructure - VCS](_Collaboration Infrastructure - VCS)
 * [Collaboration Infrastructure - Wiki](_Collaboration Infrastructure - Wiki)
-
-_Collaboration Infrastructure Wiki
-https://docs.google.com/document/d/1_HdFBn826qDSEyej1wJl2s76mkTklu5ImnIhRNsulBw/edit#
+* [Collaboration Infrastructure - Issue Tracker](_Collaboration Infrastructure - Issue Tracker)
