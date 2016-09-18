@@ -1,0 +1,11 @@
+- Wiki is in use
+  - [Wiki](https://github.com/mpeedosk/nupuvere/wiki)
+- Requirements are entered in the Wiki
+  - [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
+  - [Non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Non-functional%20requirements)
+- At least two of the functional requirements are detailed in the selected format: use case
+  - [Use case](https://github.com/mpeedosk/nupuvere/wiki/_Use%20case)
+- Issue tracker is in use
+  - [Tracker](https://github.com/mpeedosk/nupuvere/issues)
+- Meetings with the customer
+  - [Reports](https://github.com/mpeedosk/nupuvere/wiki/Meetings-with-the-customer)
