@@ -1,20 +1,25 @@
 
-## Use case: User can choose exercise.
+## Use case: User chooses an exercise to be solved
 ### Preconditions:
-Exercises has been entered to the database.
-User has opened the webpage
+1. Exercises has been entered to the database
+2. User has opened the homepage
+
+### Postconditions:
+1. System has displayed desired detailed exercise to the user
+
 ### Primary actor:
 User(Registered or unregistered)
-### Main sucess scenario:
-1. User selects desired topic from available topics.
-2. User selects age group.
-3. User selects exercise difficulty.
-4. User selects exercise from the list, that is done  based on his previous choices.
-5. Exercise is displayed to the user.
+### Main success scenario:
+1. User selects desired topic from the main menu
+2. System displays a drop-down menu for age group selection
+3. User selects the desired age group
+4. System displays the difficulty selection page with different exercise names list
+4. User selects exercise from the desired list
+5. System displays the selected exercise to the user in detail
 
-### Extensions – possible alternatives of the main success scenario
-
-* Exercises matching users choices do not exist in the database and therefore user cannot solve them.
+### Exceptions:
+1. If there are no exercises in a selected age group, system displays following message to the user: "No exercises have been added to this age group."
+2. If there are no exercises in a desired difficulty level, system displays a following message to the user: "No exercises in this difficulty."
 
 ### Functional requirements covered:
 15. User (and unregistered user) have to be able to choose exercises from different categories
