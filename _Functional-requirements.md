@@ -22,10 +22,11 @@
     - Difficulty level
     - Additional resources
     - Related tags
-3. Admin has to be able to delete existing exercises
-  1. Before deletion system has to ask admin for a confirmation 
+3. Admin has to be able to hide existing exercises
+  1. Admin can edit hided exercises
+  2. Admin can make exercises visible 
 4. Admin has to be able to see different exercises in the system and their content
-5. Admin has to be able to log in to the system with his information.
+5. Admin has to be able to log in to the system with his information
 6. Admin has to be able to create new admin accounts
 7. Admin has to have an access to the leaderboard and see user’s email
 8. Admin has to have the ability to reset the annual leaderboard whenever it is needed
