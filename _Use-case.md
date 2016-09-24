@@ -1,17 +1,17 @@
 * [Use case 1: User can choose exercise](_UC1)
 * [Use case 2: Registered user sees which exercises he has solved](_UC2)
 
-Use case 3: Adding a new exercise
-Use case 4: Updating an existing exercise
-Use case 5: Deleting an existing exercise
-Use case 6: Logging in as the admin
-Use case 7: Logging in as the user
-Use case 8: Creating a new admin account
-Use case 9: Creating a new user account
-Use case 10: Resetting the annual leader board
-Use case 11: Beholding the leader board view
-Use case 12: Solving a chosen exercise
-Use case 13: Skipping a chosen exercise
-Use case 14: Searching for the specific exercise
-Use case 15: Exporting the exercise pack
+* Use case 3: Adding a new exercise
+* Use case 4: Updating an existing exercise
+* Use case 5: Deleting an existing exercise
+* Use case 6: Logging in as the admin
+* Use case 7: Logging in as the user
+* Use case 8: Creating a new admin account
+* Use case 9: Creating a new user account
+* Use case 10: Resetting the annual leader board
+* Use case 11: Beholding the leader board view
+* Use case 12: Solving a chosen exercise
+* Use case 13: Skipping a chosen exercise
+* Use case 14: Searching for the specific exercise
+* Use case 15: Exporting the exercise pack
 
