@@ -1,4 +1,4 @@
-* [GitHub VCS is in use](https://github.com/mpeedosk/nupuvere)
+* [Git VCS is in use](https://github.com/mpeedosk/nupuvere)
 * The repository is publicly visible to everyone (read-only mode)
 * [The repository is created with the basic structure and the required dependencies are described.](https://github.com/mpeedosk/nupuvere/blob/master/README.md)
 * [Everyone has pulled the project and committed some changes](https://github.com/mpeedosk/nupuvere/commits/master)
