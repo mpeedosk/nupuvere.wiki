@@ -23,7 +23,7 @@
     - Additional resources
     - Related tags
 3. Admin has to be able to hide existing exercises
-  1. Admin can edit hided exercises
+  1. Admin can edit hidden exercises
   2. Admin can make exercises visible 
 4. Admin has to be able to see different exercises in the system and their content
 5. Admin has to be able to log in to the system with his information
@@ -35,7 +35,7 @@
   1. E-mail
   2. Name
   3. Username
-11. The system has to allow registred user to log in
+11. The system has to allow registered user to log in
 12. Registered and unregistered users have to be able to see exercises content [(UC1)](https://github.com/mpeedosk/nupuvere/wiki/_UC1)
 13. Unregistered user should be unable to enter and see the answer of the exercise
 14. Registered user has to be able to solve exercises and receive points for correct answers
