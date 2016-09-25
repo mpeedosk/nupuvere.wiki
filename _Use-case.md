@@ -14,4 +14,6 @@
 * Use case 13: Skipping a chosen exercise
 * Use case 14: Searching for the specific exercise
 * Use case 15: Exporting the exercise pack
+* Use case 16: Email verification
+* Use case 17: Password renewal
 
