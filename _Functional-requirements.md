@@ -69,3 +69,4 @@
   2. How many times each exercise has been solved incorrectly
   3. How many attempts have made to solve the exercise
 20. Admin has to be able to export exercise content
+21. System must allow user to renew his password if he is unable to log in
