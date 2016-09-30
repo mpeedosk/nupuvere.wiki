@@ -33,6 +33,7 @@ Admin
 3.b.7.2 User selects correct answers form the added exercises
 
 **3.c Admin chooses "Ordering" exercise**
+
 3.b.7.1 User adds desired amount of answers to choose from
   
 3.b.7.2 User orders the added answers
