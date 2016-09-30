@@ -20,14 +20,14 @@ Admin
 8. User selects the correspondent difficulty level of the exercise
 
 ### Alternatives:
-3.a Admin chooses "Multiple choices" exercise to be added
+**3.a Admin chooses "Multiple choices" exercise to be added**
 
-3.b Admin chooses "Multiple correct choices" exercise to be added
+**3.b Admin chooses "Multiple correct choices" exercise to be added**
   
    3.b.7.1 User adds desired amount of answers to choose from
   
    3.b.7.2 User selects correct answers form the added exercises
 
-3.c Admin chooses "Ordering" exercise 
+**3.c Admin chooses "Ordering" exercise **
 
 ### Exceptions:
