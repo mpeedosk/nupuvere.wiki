@@ -21,7 +21,9 @@ Admin
 
 ### Alternatives:
 3.a Admin chooses "Multiple choices" exercise to be added
+
 3.b Admin chooses "Multiple correct choices" exercise to be added
+
 3.c Admin chooses "Ordering" exercise 
 
 ### Exceptions:
