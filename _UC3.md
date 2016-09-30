@@ -21,19 +21,15 @@ Admin
 
 ### Alternatives:
 **3.a Admin chooses "Multiple choices" exercise to be added**<br>
-3.a.7.1 User adds desired amount of answers to choose from
-  
-3.a.7.2 User selects the correct answer form the added exercises
+3.a.7.1 User adds desired amount of answers to choose from <br>
+3.a.7.2 User selects the correct answer form the added exercises <br>
 
-**3.b Admin chooses "Multiple correct choices" exercise to be added**
-  
-3.b.7.1 User adds desired amount of answers to choose from
-  
-3.b.7.2 User selects correct answers form the added exercises
+**3.b Admin chooses "Multiple correct choices" exercise to be added** <br>
+3.b.7.1 User adds desired amount of answers to choose from <br>
+3.b.7.2 User selects correct answers form the added exercises <br>
 
-**3.c Admin chooses "Ordering" exercise**
+**3.c Admin chooses "Ordering" exercise**<br>
+3.b.7.1 User adds desired amount of answers to choose from<br>
+3.b.7.2 User orders the added answers<br>
 
-3.b.7.1 User adds desired amount of answers to choose from
-  
-3.b.7.2 User orders the added answers
 ### Exceptions:
