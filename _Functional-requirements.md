@@ -5,7 +5,7 @@
   2. Admin has to add a correct answer to the exercise
   3. Adding the answer can be made in a following way:
     - Textual answers
-    - Multiple choice answers
+    - Multiple choice answers (one or many correct)
     - Numerical answers
     - Ordering answers
   4. Exercises have to have :
