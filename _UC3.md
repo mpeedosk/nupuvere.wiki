@@ -11,7 +11,7 @@ Admin
 
 ### Main success scenario:
 1. User chooses Exercise view on the menu
-2. System displays a new page with lastly inserted exercises' information and displays buttons to add new ones
+2. System displays the exercise view page with a list of all the inserted exercises and displays buttons to add new ones
 3. User chooses "Textual/Numeric" exercise to be added
 4. System displays the exercise insertion page
 5. User enters exercise title and content to the correspondent insertion fields
