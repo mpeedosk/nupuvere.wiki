@@ -11,7 +11,7 @@ Admin
 
 ### Main success scenario:
 1. User chooses Exercise view on the menu
-2. System displays the exercise view page with lastly inserted exercises' information
+2. System displays the exercise view page with a list of all the inserted exercises
 3. User chooses the exercise to be updated
 4. System displays the chosen exercise with the insertion fields 
 5. User makes desired changes
