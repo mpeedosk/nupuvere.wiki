@@ -23,4 +23,4 @@ Admin
 5.a.1 System keeps the exercise in the database and user stays in the exercise view 
 
 ### Functional requirements covered:
-* 2. Admin has to be able to update existing exercises 
+* 4. Admin has to be able to delete an existing exercise
