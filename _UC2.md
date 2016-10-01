@@ -1,4 +1,7 @@
 ##Use case: Registered user sees which exercises he has solved
+### Primary actor:
+Registered user
+
 ### Preconditions:
 1. User has opened homepage
 2. User has logged in
@@ -7,9 +10,6 @@
 ### Postconditions: 
 1. Exercise list is displayed
 2. Exercises which user has solved are displayed as ticked
-
-### Primary actor:
-Registered user
 
 ### Main success scenario:
 1. User selects desired topic from the main menu
