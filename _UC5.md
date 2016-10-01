@@ -19,7 +19,7 @@ Admin
 7. System displays a message to the user that the exercise has been successfully deleted
 
 ### Alternatives:
-5.a User does not confirm his decision to delete the exercise<br>
+**5.a User does not confirm his decision to delete the exercise<br>**
 5.a.1 System keeps the exercise in the database and user stays in the exercise view 
 
 ### Functional requirements covered:
