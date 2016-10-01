@@ -1,4 +1,4 @@
-1. Admin has to be able to enter new exercises to the system
+1. Admin has to be able to enter new exercises to the system [UC3](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
   1. Adding an exercise can be made in a following way:
     - Textual exercises
     - Textual and pictorial exercises
