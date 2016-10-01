@@ -19,6 +19,7 @@ Admin
 7. User enters the correct answer, exercise author and the keywords to the correspondent insertion fields
 8. User selects the correspondent difficulty level of the exercise
 9. User confirms his choices and system saves the exercise to the database
+10. System displays a message to the user that the exercise has been successfully added
 
 ### Alternatives:
 **3.a User chooses "Multiple choices" exercise to be added**<br>
