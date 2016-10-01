@@ -1,5 +1,8 @@
 
 ## Use case: User chooses an exercise to be solved
+### Primary actor:
+User(Registered or unregistered)
+
 ### Preconditions:
 1. Exercises has been entered to the database
 2. User has opened the homepage
@@ -7,8 +10,6 @@
 ### Postconditions:
 1. System has displayed desired detailed exercise to the user
 
-### Primary actor:
-User(Registered or unregistered)
 ### Main success scenario:
 1. User selects desired topic from the main menu
 2. System displays a drop-down menu for age group selection
