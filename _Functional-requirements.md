@@ -23,7 +23,7 @@
     - Answer
     - Difficulty level
     - Additional resources
-    - Related tags
+    - Related keywords
     - Pictures and their subtitles
 3. Admin has to be able to hide existing exercises
   1. Admin can edit hidden exercises
