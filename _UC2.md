@@ -20,7 +20,7 @@ Registered user
 	
 ### Exceptions:
 User will be unable to see ticks if:
-1. Solved exercise is not ticked, because of database error
+1. Solved exercise is not ticked, because of database error <br>
 2. Solved exercise is not visible, because the exercise has been deleted from the database
 
 ### Functional requirements covered:
