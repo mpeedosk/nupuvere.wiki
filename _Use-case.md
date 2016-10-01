@@ -2,7 +2,7 @@
 * [Use case 2: Registered user sees which exercises he has solved](_UC2)
 * [Use case 3: Adding a new exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
 * [Use case 4: Updating an existing exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC4)
-* Use case 5: Deleting an existing exercise
+* [Use case 5: Deleting an existing exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC5)
 * Use case 6: Logging in as the admin
 * Use case 7: Logging in as the user
 * Use case 8: Creating a new admin account
