@@ -16,7 +16,7 @@ Admin
 4. System displays the chosen exercise with the insertion fields 
 5. User makes desired changes
 6. User confirms his changes and system saves the exercise to the database
-7. System displays a message to the user that the exercise has been successfully deleted
+7. System displays a message to the user that the exercise has been successfully updated
 
 ### Exception:
 6.a If user chooses to not confirm the changes, system does not update the data
