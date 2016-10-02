@@ -6,7 +6,7 @@
 * Use case 6: Logging in to the webpage
 * Use case 7: Hiding an existing exercise
 * Use case 8: Creating a new admin account
-* Use case 9: Creating a new user account
+* [Use case 9: Creating a new user account](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
 * Use case 10: Resetting the annual leader board
 * Use case 11: Beholding the leader board view
 * Use case 12: Solving a chosen exercise
