@@ -1,4 +1,4 @@
-1. Admin has to be able to enter new exercises to the system [UC3](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
+1. Admin has to be able to enter new exercises to the system [(UC3)](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
   1. Adding an exercise can be made in a following way:
     - Textual exercises
     - Textual and pictorial exercises
@@ -16,7 +16,7 @@
     - related tags
   5. Admin has to be able to add multiple pictures to one exercise
   6. Admin has to be able to add subtitles to the added pictures in one exercise for referencing purposes
-2. Admin has to be able to update existing exercises
+2. Admin has to be able to update existing exercises [(UC4)](https://github.com/mpeedosk/nupuvere/wiki/_UC4)
   1. Following items can be updated in the exercise:
     - Text
     - Category
@@ -28,7 +28,7 @@
 3. Admin has to be able to hide existing exercises
   1. Admin can edit hidden exercises
   2. Admin can make exercises visible 
-4. Admin has to be able to delete an existing exercise
+4. Admin has to be able to delete an existing exercise [(UC5)](https://github.com/mpeedosk/nupuvere/wiki/_UC5)
 5. Admin has to be able to see different exercises in the system and their content
 6. Admin has to be able to log in to the system with his information
 7. Only one admin has to be able to create new admin accounts and delete them
@@ -38,7 +38,7 @@
   3. User score
 9. Admin has to have the ability to reset the annual leaderboard whenever it is needed
 10. Users have to be able to see annual and all-time leaderboard and their position regarding to them.
-11. The system has to allow user registration with a following information:
+11. The system has to allow user registration with a following information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
   1. E-mail
   2. Full name
   3. Username
