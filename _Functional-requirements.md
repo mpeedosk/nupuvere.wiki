@@ -25,9 +25,9 @@
     - Additional resources
     - Related keywords
     - Pictures and their subtitles
-3. Admin has to be able to hide existing exercises
+3. Admin has to be able to hide existing exercises [(UC7)](https://github.com/mpeedosk/nupuvere/wiki/_UC7)
   1. Admin should be able to edit hidden exercises
-  2. Admin should be able to make exercises visible 
+  2. Admin should be able to make exercises visible [(UC18)](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
 4. Admin has to be able to delete an existing exercise [(UC5)](https://github.com/mpeedosk/nupuvere/wiki/_UC5)
 5. Admin has to be able to see different exercises in the system and their content
 6. Admin has to be able to log in to the system with his information
