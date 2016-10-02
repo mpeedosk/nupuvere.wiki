@@ -7,7 +7,7 @@ Admin
 
 ### Postconditions:
 1. User has successfully hidden a chosen exercise from the registered and unregistered users(students)
-2. System has added an informational tag to the exercise that it has been hidden
+2. System has added an informational tag to the exercise that it is hidden
 
 ### Main success scenario:
 1. User chooses exercise view on the menu
