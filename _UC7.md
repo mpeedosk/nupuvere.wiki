@@ -4,6 +4,7 @@ Admin
 ### Preconditions:
 1. User has logged in to the web page
 2. System has displayed administrative view
+3. The chosen exercise is visible
 
 ### Postconditions:
 1. User has successfully hidden a chosen exercise from the registered and unregistered users(students)
