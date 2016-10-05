@@ -3,7 +3,7 @@
 * [Use case 3: Adding a new exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
 * [Use case 4: Updating an existing exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC4)
 * [Use case 5: Deleting an existing exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC5)
-* Use case 6: Logging in to the webpage
+* [Use case 6: Logging in to the webpage](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
 * [Use case 7: Hiding an existing exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC7)
 * Use case 8: Creating a new admin account
 * [Use case 9: Creating a new user account](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
