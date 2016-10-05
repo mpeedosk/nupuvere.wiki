@@ -16,4 +16,4 @@
 * Peer-review responses due `5 December`
 * Final Demo Day `14 December`
 
-Testenvironment [nupuvere-test.herokuapp.com](nupuvere-test.herokuapp.com)
+Testenvironment [nupuvere-test.herokuapp.com](https://nupuvere-test.herokuapp.com/)
