@@ -15,3 +15,5 @@
 * Peer reviews due `21 November`
 * Peer-review responses due `5 December`
 * Final Demo Day `14 December`
+
+Test environment [nupuvere-test.herokuapp.com](nupuvere-test.herokuapp.com)
