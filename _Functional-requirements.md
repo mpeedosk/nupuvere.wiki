@@ -38,11 +38,11 @@
   3. User score
 9. Admin has to have the ability to reset the annual leaderboard whenever it is needed
 10. Users have to be able to see annual and all-time leaderboard and their position in the leaderboard.
-11. The system has to allow user registration with a following information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
+11. The system has to allow user registration with a following user information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
   1. Username
   2. Full name
   3. e-mail address
-12. The system has to allow registered user to log in [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
+12. The system has to allow registered user to log in with username and password [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
 13. Registered and unregistered users have to be able to see exercises content [(UC1)](https://github.com/mpeedosk/nupuvere/wiki/_UC1)
 14. Unregistered user should be unable to enter and see the answer of the exercise
 15. Registered user has to be able to solve exercises and receive points for correct answers
