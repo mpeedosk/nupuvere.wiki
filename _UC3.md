@@ -51,5 +51,9 @@ Admin
 5.b.1 User enters additional resources to the correspondent field 
 5.b.2 User confirms his choices and system saves the exercise data to the database
 
+###Exceptions:
+**5.a User does not fill in all of the mandatory insertion fields**<br>
+5.a.1 System reminds user to fill in all of the fields
+
 ### Functional requirements covered:
 * 1. Admin has to be able to enter new exercises to the system 
