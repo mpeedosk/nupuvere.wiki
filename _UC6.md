@@ -4,10 +4,10 @@ Registered user
 ### Precondition: 
 1. User has opened the home page
 2. System has displayed a home page with log in form
-###Success postconditions:
+### Success postconditions:
 1. System redirects user logged in home page view 
 2. User is logged in
-###Main success scenario:
+### Main success scenario:
 1. User fills in the blanks with the following information:
 a) Email or Username
 b) Password
@@ -15,11 +15,11 @@ b) Password
 3. System accepts input data and validates it
 4. System redirects user to the logged in home page view
 
-###Exeptions:
+### Exeptions:
 2. User tries to log in with invalid data
 2.1 System prompts user with a message to correct his mistakes
 2.2 User closes the pop-up
 2.3 Steps 2.1 and 2.2 will be repeated until logging in is successful or use case 16 is triggered
 
-###Functional requirements covered:
+###1. Functional requirements covered:
 * 12. The system has to allow registered user to log in
