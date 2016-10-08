@@ -45,12 +45,13 @@
 12. The system has to allow registered user to log in with username and password [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
 13. Registered and unregistered users have to be able to see exercises content [(UC1)](https://github.com/mpeedosk/nupuvere/wiki/_UC1)
 14. Unregistered user should be unable to enter and see the answer of the exercise
-15. Registered user has to be able to solve exercises and receive points for correct answers
-  1. System has to give 1 point for each correctly solved exercise
+15. Registered user has to be able to answer exercises. 
+  1. System has to give 1 point if the question is answered correctly the first time user solves the exercise.
+  2. User can look the hint for the exercise without losing the point.
   2. System has to display the right answer to the user after he has solved the exercise correctly
-  3. In a case where the answer was incorrect system has to display the following options to the user:
+  3. In a case where the answer was incorrect system has to display the following  to the user:
     - Try Again
-    - Show solution
+  4. If user has solved the exercise incorrectly he now has an option to look the correct answer.
 16. Registered user should see which exercises they have already solved ([UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
 17. User (and unregistered user) have to be able to choose exercises from different categories ([UC1](https://github.com/mpeedosk/nupuvere/wiki/_UC1), [UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
   1. Categories should be following:
