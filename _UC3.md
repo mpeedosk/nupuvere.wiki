@@ -15,14 +15,14 @@ Admin
 3. User chooses "Textual/Numeric" exercise to be added
 4. System displays the exercise insertion page
 5. User enters the following information to the correspondent insertion fields:
-* Title
-* Content
-* Category
-* Age group
-* Difficulty level
-* Correct answer
-* Exercise author
-* Keywords
+  * Title
+  * Content
+  * Category
+  * Age group
+  * Difficulty level
+  * Correct answer
+  * Exercise author
+  * Keywords
 6. User confirms his choices and system saves the exercise to the database
 7. System displays a message to the user that the exercise has been successfully added
 
