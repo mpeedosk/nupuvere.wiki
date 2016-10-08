@@ -4,9 +4,11 @@ Registered user
 ### Precondition: 
 1. User has opened the home page
 2. System has displayed a home page with log in form
-### Success postconditions:
+
+### Success postconditions: 
 1. System redirects user logged in home page view 
 2. User is logged in
+
 ### Main success scenario:
 1. User fills in the blanks with the following information:
 a) Email or Username
