@@ -71,10 +71,12 @@
     - Medium
     - Hard
 18. User should be able to skip exercises with "next exercise" button. Going back to the previous exercise is not allowed. 
-19. The system must allow registered and unregistered users to search for exercises using keywords
+19. The system must allow registered and unregistered users to search for exercises using keywords*
 20. Admin has to be able to see following statistics:
   1. How many times each exercise has been solved correctly
   2. How many times each exercise has been solved incorrectly
   3. How many attempts have made to solve the exercise
 21. Admin has to be able to export exercise content
 22. System must allow user to renew his password if he is unable to log in
+
+*Bonus requirement, implemented if enough time.
