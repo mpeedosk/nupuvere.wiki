@@ -11,7 +11,7 @@ Registered user
 
 ### Main success scenario:
 1. User fills in the blanks with the following information:
-a) Email or Username
+a) Username
 b) Password
 2. User clicks log in 
 3. System accepts input data and validates it
