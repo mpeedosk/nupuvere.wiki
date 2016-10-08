@@ -7,3 +7,4 @@
 6. The system must support the latest version of the most common browsers, e.g. Chrome, Internet Explorer and Firefox
 7. The system should have basic keyboard support, i.e. submitting question answers with enter key, switching between different text boxes with tab key
 8. All exercises should be accessible with no more than 3 clicks 
+9. The system must be also fitted for using on smartphone or tablet 
