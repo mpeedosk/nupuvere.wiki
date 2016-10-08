@@ -47,7 +47,7 @@
 14. Unregistered user should be unable to enter and see the answer of the exercise
 15. Registered user has to be able to answer exercises. 
   1. System has to give 1 point if the question is answered correctly the first time user solves the exercise.
-  2. User can look the hint for the exercise without losing the point.
+  2. User can look at the hint for the exercise without losing the point.
   2. System has to display the right answer to the user after he has solved the exercise correctly
   3. In a case where the answer was incorrect system has to display the following  to the user:
     - Try Again
