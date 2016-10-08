@@ -60,6 +60,7 @@
     - Physics 
     - Biology
     - Geography
+    - Additional categories can be added
   2. Each category has to have exercises in different age groups: 
     - Kindergarten - 2nd grade
     - 3rd - 6th grade
@@ -69,7 +70,7 @@
     - Easy
     - Medium
     - Hard
-18. User should be able to skip exercises with a “next” and/or “back” button 
+18. User should be able to skip exercises with "next exercise" button. Going back to the previous exercise is not allowed. 
 19. The system must allow registered and unregistered users to search for exercises using keywords
 20. Admin has to be able to see following statistics:
   1. How many times each exercise has been solved correctly
