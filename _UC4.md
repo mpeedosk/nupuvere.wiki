@@ -19,7 +19,8 @@ Admin
 7. System displays a message to the user that the exercise has been successfully updated
 
 ### Exception:
-6.a If user chooses to not confirm the changes, system does not update the data
+**6.a User does not confirm the changes**<br>
+6.a.1 System does not update the data<br>
 
 ### Functional requirements covered:
 * 2. Admin has to be able to update existing exercises 
