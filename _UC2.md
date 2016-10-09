@@ -19,7 +19,7 @@ Registered user
 5. Users distinguishes exercises that he has solved by seeing a tick in front of the exercises that he has solved
 	
 ### Exceptions:
-User will be unable to see ticks if:<br>
+**User will be unable to see ticks if:**<br>
 1. Solved exercise is not ticked, because of database error <br>
 2. Solved exercise is not visible, because the exercise has been deleted from the database
 
