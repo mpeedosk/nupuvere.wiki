@@ -148,7 +148,7 @@
 ### 4th Iteration
 * Increasing the application functionality to 100%
   - Team
-  - Estimate - `20 hours`
+  - Estimate - `60 hours`
 * Release notes 
   - Martin Peedosk, Martin Liba
   - Estimate - `20 minutes`
@@ -157,7 +157,7 @@
   - Estimate - `8 hours`
 * Verify non-functional requirements 
   - team
-  - Estimate - `2 hours`
+  - Estimate - `6 hours`
 * Ensure that build process is executable 
   - Martin Peedosk, Martin Liba
   - Estimate - `30 minutes`
