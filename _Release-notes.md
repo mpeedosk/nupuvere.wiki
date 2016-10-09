@@ -15,5 +15,5 @@
 
 **Known bugs:**  
 Mobile view is missing a link to homepage [issue #46](../issues/46)  
-"Tühista" and "Näita vastust" buttons not in the correct place on mobile [issue #47](../issues/47)  
+"Tühista" and "Näita vastust" buttons not in the correct place on small screens [issue #47](../issues/47)  
 Username and points not displaying correctly on small screens [issue #48](../issues/48)  
