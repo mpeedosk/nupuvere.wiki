@@ -19,8 +19,8 @@ User(Registered or unregistered)
 5. System displays the selected exercise to the user in detail
 
 ### Exceptions:
-1. If there are no exercises in a selected age group, system displays following message to the user: "No exercises have been added to this age group."
-2. If there are no exercises in a desired difficulty level, system displays a following message to the user: "No exercises in this difficulty."
+1. If there are no exercises in a selected age group, system displays a correspondent message to the user
+2. If there are no exercises in a desired difficulty level, system displays a correspondent message to the user
 
 ### Functional requirements covered:
 * 15. User (and unregistered user) have to be able to choose exercises from different categories
