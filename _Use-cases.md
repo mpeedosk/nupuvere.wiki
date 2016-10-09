@@ -18,5 +18,6 @@
 * [Use case 18: Deleting an existing admin account](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
 * [Use case 19: Beholding the leader board view (as user)](https://github.com/mpeedosk/nupuvere/wiki/_UC19)
 * [Use case 20: Changing categories' order](https://github.com/mpeedosk/nupuvere/wiki/_UC20)
+* [Use case 21: Beholding the exercises information view](https://github.com/mpeedosk/nupuvere/wiki/_UC21)
 
 
