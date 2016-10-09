@@ -10,10 +10,10 @@ Admin
 2. System has saved all of the inserted data to the database
 
 ### Main success scenario:
-1. User chooses Exercise view on the menu
+1. User chooses Exercise view on the menu - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/admin%20-%20%C3%BClesanded?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 2. System displays the exercise view page with a list of all the inserted exercises and displays buttons to add new ones
 3. User chooses "Textual/Numeric" exercise to be added
-4. System displays the exercise insertion page
+4. System displays the exercise insertion page - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande+lisamine+-+tekstiline+numbriline?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 5. User enters the following information to the correspondent insertion fields:
   * Title
   * Content
