@@ -9,3 +9,6 @@
 **26. September**- 12.00
 * 45min
 * [Report](https://drive.google.com/file/d/0B_OeK8V3ZGj8LXdGWjRuMUxvVms/view?usp=sharing)
+
+**3. October**- 12.00
+* 35min
