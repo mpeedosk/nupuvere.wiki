@@ -99,28 +99,28 @@
   - Estimate - `1.5 hours (30min each week)`
 
 ### 3rd Iteration
-* Create the registration page
+* Create the registration page [Issue](../issues/57)
   - Alo Vals 
   - Estimate - `4 hours`
-* Implement password renewal
+* Implement password renewal [Issue](../issues/59)
   - Martin Liba
   - Estimate - `6 hours`
-* Implement highscore board
+* Implement highscore board [Issue](../issues/60)
   - Helbe-Laura Nikitkina
   - Estimate - `4 hours`
-* Implement different exercise views
+* Implement different exercise views [Issue](../issues/61)
   - Martin Peedosk
   - Estimate - `15 hours`
-* Implement admin authentication
+* Implement admin authentication [Issue](../issues/62)
   - Martin Peedosk
   - Estimate - `3 hours`
-* Create admin page view
+* Create admin page view [Issue](../issues/63)
   - Alo Vals, Martin Liba
   - Estimate `5 hours`
-* Adjust pages to fit different resolutions
+* Adjust pages to fit different resolutions [Issue](../issues/64)
   - Alo Vals, Martin Liba, Helbe-Laura Nikitkina
   - Estiamte `7 hours`
-* Checking the correct answer
+* Checking the correct answer [Issue](../issues/65)
   - Martin Peedosk
   - Estimate `10 hours`
 * Build process
