@@ -15,6 +15,7 @@
 * Use case 15: Exporting the exercise pack
 * Use case 16: Password renewal
 * Use case 17: Adding categories
-* [Use case 18: Making hidden exercise visible](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
+* [Use case 18: Making a hidden exercise visible](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
+* Use case 19: Deleting an existing admin account
 
 
