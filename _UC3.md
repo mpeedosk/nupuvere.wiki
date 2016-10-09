@@ -40,20 +40,20 @@ Admin
 3.b.2 User orders the added answers<br>
 
 **5.a User chooses to add pictures to the exercise**<br>
-5.a.1 User clicks on the picture upload button
-5.a.2 User chooses a picture from his local file system to be uploaded
-5.a.3 System uploads the picture
-5.a.4 User enters the subtitle to the picture in the correspondent field
-5.a.5 Steps 5.a.1-5.a.4 will be repeated if user chooses to add more than 1 picture
-5.a.6 User confirms his choices and system saves the exercise data to the database
+5.a.1 User clicks on the picture upload button<br>
+5.a.2 User chooses a picture from his local file system to be uploaded<br>
+5.a.3 System uploads the picture<br>
+5.a.4 User enters the subtitle to the picture in the correspondent field<br>
+5.a.5 Steps 5.a.1-5.a.4 will be repeated if user chooses to add more than 1 picture<br>
+5.a.6 User confirms his choices and system saves the exercise data to the database<br>
 
 **5.b User chooses to add additional resources to the exercise**<br>
-5.b.1 User enters additional resources to the correspondent field 
-5.b.2 User confirms his choices and system saves the exercise data to the database
+5.b.1 User enters additional resources to the correspondent field <br>
+5.b.2 User confirms his choices and system saves the exercise data to the database<br>
 
 ###Exceptions:
 **5.a User does not fill in all of the mandatory insertion fields**<br>
-5.a.1 System reminds user to fill in all of the fields
+5.a.1 System reminds user to fill in all of the fields<br>
 
 ### Functional requirements covered:
 * 1. Admin has to be able to enter new exercises to the system 
