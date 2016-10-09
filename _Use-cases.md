@@ -9,7 +9,7 @@
 * [Use case 9: Creating a new user account](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
 * [Use case 10: Resetting the annual leader board](https://github.com/mpeedosk/nupuvere/wiki/_UC10)
 * [Use case 11: Beholding the leader board view (as admin)](https://github.com/mpeedosk/nupuvere/wiki/_UC11)
-* Use case 12: Solving a chosen exercise
+* [Use case 12: Solving a chosen exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC12)
 * [Use case 13: Skipping a chosen exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC13)
 * [Use case 14: Searching for the specific exercise using search engine](https://github.com/mpeedosk/nupuvere/wiki/_UC14)
 * [Use case 15: Password renewal](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
