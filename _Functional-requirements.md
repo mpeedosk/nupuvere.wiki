@@ -32,10 +32,11 @@
 5. Admin has to be able to see different exercises in the system and their content [(UC21)](https://github.com/mpeedosk/nupuvere/wiki/_UC21)
 6. Admin has to be able to log in to the system with his information [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
 7. Only one admin (super admin) has to be able to create new admin accounts and delete them ([UC8](https://github.com/mpeedosk/nupuvere/wiki/_UC8), [UC18](https://github.com/mpeedosk/nupuvere/wiki/_UC18))
-8. Admin has to have an access to the leaderboard's following information:
+8. Admin has to have an access to the leaderboard's following information: [(UC11)](https://github.com/mpeedosk/nupuvere/wiki/_UC11)
   1. User email
   2. User full name
   3. User score
+  4. Position in the leaderboard
 9. Admin has to have the ability to reset the annual leaderboard whenever it is needed [(UC10)](https://github.com/mpeedosk/nupuvere/wiki/_UC10)
 10. Users have to be able to see annual and all-time leaderboard and their position in the leaderboard
 11. The system has to allow user registration with a following user information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
@@ -80,11 +81,6 @@
   3. How many attempts have made to solve the exercise
 21. Admin has to be able to export exercise content
 22. System must allow users and admins to renew their passwords if they are unable to log in [(UC15)](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
-23. Admin has to be able to see annual and all-time leaderboards with the following information: [(UC11)](https://github.com/mpeedosk/nupuvere/wiki/_UC11)
-  1. Users' usernames
-  2. Users' emails
-  3. Users' points
-  4. Users' position<br>
-24. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
+23. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
 
 *Bonus requirement, implemented if enough time
