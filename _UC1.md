@@ -11,12 +11,12 @@ User(Registered or unregistered)
 System has displayed desired detailed exercise to the user
 
 ### Main success scenario:
-1. User selects desired topic from the main menu
+1. User selects desired topic from the main menu - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/Esileht?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 2. System displays a drop-down menu for age group selection
 3. User selects the desired age group
-4. System displays the difficulty selection page with different exercise names list
+4. System displays the difficulty selection page with different exercise names list - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/Copy%20of%20%C3%9Clesande%20taseme%20valimine%20sisselogimata%20kasutaja?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 4. User selects exercise from the desired list
-5. System displays the selected exercise to the user in detail
+5. System displays the selected exercise to the user in detail - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesanne%20-%20tekst?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 
 ### Exceptions:
 **1.a There are no exercises in a selected age group**<br>
