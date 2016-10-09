@@ -23,9 +23,11 @@
   - At the end of monitoring sampel users they fill questionnaire about usability and satisfaction
 
 # Availability
-1. System is free to use for everyone at any time
-2. kas availibility alla ei käinud sellised asjad, et lehekülg on maksimaalselt ühes nädalas maas kuni 2h jne
+1. System may be unavailable at most  2 hours per week
+ - This can be checked by analyzing system up-time from the server logs
 
 # Safety
 1. System must maintain the connection between exercise and category when category is accidentally removed and then added again
-2. äkki safety alla saab selle panna, et system must not crash when invalid input in inserted
+ - User who has administrator rights will delete category and then adds it again. Result will be recorded
+2. System must not crash when invalid input is inserted
+ - There will be automated tests to see how system behaves
