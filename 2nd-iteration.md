@@ -5,5 +5,5 @@
 * [Use cases](https://github.com/mpeedosk/nupuvere/wiki/_Use%20case)
 * [Mockups](https://github.com/mpeedosk/nupuvere/wiki/_Mockups)
 * [Scope](https://github.com/mpeedosk/nupuvere/wiki/_Project%20plan#scope)
-* [Release notes](https://github.com/mpeedosk/nupuvere/wiki/_Release%20notes)
+* [Release notes](https://github.com/mpeedosk/nupuvere/wiki/Release%20notes)
 
