@@ -8,7 +8,7 @@ User(Registered or unregistered)
 2. User has opened the homepage
 
 ### Postconditions:
-1. System has displayed desired detailed exercise to the user
+System has displayed desired detailed exercise to the user
 
 ### Main success scenario:
 1. User selects desired topic from the main menu
