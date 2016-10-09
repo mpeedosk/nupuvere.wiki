@@ -72,7 +72,7 @@
     - Medium
     - Hard
 18. User should be able to skip the current exercise and move on to the next one in the same difficulty level 
-  - Skipping to the previous exercise can be done only through menu
+  - Skipping to the previous exercise can be done only through menu [(UC13)](https://github.com/mpeedosk/nupuvere/wiki/_UC13)
 19. The system must allow registered and unregistered users to search for exercises using keywords* [(UC14)](https://github.com/mpeedosk/nupuvere/wiki/_UC14)
 20. Admin has to be able to see following statistics: 
   1. How many times each exercise has been solved correctly
