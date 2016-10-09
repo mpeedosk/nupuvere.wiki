@@ -19,9 +19,9 @@ b) Password
 
 ### Exeptions:
 2. User tries to log in with invalid data
-2.1 System prompts user with a message to correct his mistakes
-2.2 User closes the pop-up
-2.3 Steps 2.1 and 2.2 will be repeated until logging in is successful or use case 16 is triggered
+2.1 System prompts user with a message to correct his mistakes<br>
+2.2 User closes the pop-up<br>
+2.3 Steps 2.1 and 2.2 will be repeated until logging in is successful or use case 16 is triggered<br>
 
 ###1. Functional requirements covered:
 * 12. The system has to allow registered user to log in
