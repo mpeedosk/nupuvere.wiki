@@ -84,5 +84,5 @@
   1. Users' usernames
   2. Users' emails
   3. Users' points
-  4. Users' position
+  4. Users' position<br>
 *Bonus requirement, implemented if enough time
