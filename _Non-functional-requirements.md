@@ -1,9 +1,12 @@
 # Perfomance
-1. The system must support the following resolutions :
-  1. From 320x480 to 1920x1080
+1. The system must support the following resolutions: from 320x480 to 1920x1080
+  - Testing will be performed on smartphone, tablet and computer
 2. The system must be capable of handling at least 5000 users (not concurrent)
+  - Load testing will be performed with apache JMeter tool
 3. The system must support the latest version of the most common browsers, e.g. Chrome, Internet Explorer and Firefox
+  - System will be tested with newest versions of common browsers: Chrome, Internet Explorer and Firefox
 4. The system should have basic keyboard support, i.e. submitting question answers with enter key, switching between different text boxes with tab key
+  - Manual testing of the system and checking if enter and tab keys work like they should
 5. The system must be also fitted for using on smartphone or tablet
 6. Each exercise should have buttons for: submitting, additional resources, showing the solution, moving to the next exercise, moving back to the exercise list view
 
