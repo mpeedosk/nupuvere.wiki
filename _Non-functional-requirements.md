@@ -5,7 +5,7 @@
 3. The system must support the latest version of the most common browsers, e.g. Chrome, Internet Explorer and Firefox
 4. The system should have basic keyboard support, i.e. submitting question answers with enter key, switching between different text boxes with tab key
 5. The system must be also fitted for using on smartphone or tablet
-6. Each exercise should have buttons for: submitting, additional resources, showing the solution, moving to the next exercise, moving to the last exercise 
+6. Each exercise should have buttons for: submitting, additional resources, showing the solution, moving to the next exercise, moving back to the exercise list view
 
 # Usability
 1. All users will be able to use the system without requiring assistance
