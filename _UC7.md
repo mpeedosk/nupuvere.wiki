@@ -11,7 +11,7 @@ Admin
 2. System has added an informational tag to the exercise that it is hidden
 
 ### Main success scenario:
-1. User chooses exercise view on the menu
+1. User chooses exercise view on the menu [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/admin%20-%20%C3%BClesanded?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 2. System displays the exercise view page with a list of all the inserted exercises
 3. User chooses the exercise to be hidden
 4. System hides the exercise and its information 
