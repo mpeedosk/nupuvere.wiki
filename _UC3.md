@@ -29,7 +29,7 @@ Admin
 ### Alternatives:
 **3.a User chooses "Multiple choices" exercise to be added**<br>
 3.a.1 User adds desired amount of answers to choose from <br>
-3.a.1 Admin selects the correct answer form the added exercises <br>
+3.a.2 Admin selects the correct answer form the added exercises <br>
 
 **3.b User chooses "Multiple correct choices" exercise to be added** <br>
 3.b.1 User adds desired amount of answers to choose from <br>
@@ -45,11 +45,11 @@ Admin
 5.a.3 System uploads the picture<br>
 5.a.4 User enters the subtitle to the picture in the correspondent field<br>
 5.a.5 Steps 5.a.1-5.a.4 will be repeated if user chooses to add more than 1 picture<br>
-5.a.6 User confirms his choices and system saves the exercise data to the database<br>
+5.a.6 Main success scenario continues from the step 6
 
 **5.b User chooses to add additional resources to the exercise**<br>
 5.b.1 User enters additional resources to the correspondent field <br>
-5.b.2 User confirms his choices and system saves the exercise data to the database<br>
+5.b.2 Main success scenario continues from the step 6
 
 ###Exceptions:
 **5.a User does not fill in all of the mandatory insertion fields**<br>
