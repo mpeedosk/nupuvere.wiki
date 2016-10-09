@@ -1,6 +1,6 @@
 ## Use case 6: Logging in to the webpage
 ### Primary actor: 
-Registered user
+Registered user or admin
 ### Precondition: 
 1. User has opened the home page
 2. System has displayed a home page with log in form
@@ -25,3 +25,4 @@ b) Password
 
 ###1. Functional requirements covered:
 * 12. The system has to allow registered user to log in
+* 6. Admin has to be able to log in to the system with his information
