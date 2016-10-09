@@ -11,16 +11,24 @@ Super admin
 
 ### Main success scenario:
 1. User chooses administrators view from the menu [mockup]
-(https://nupuvere.mybalsamiq.com/projects/nupuvere/Esileht%20-%20administraator)
+(https://nupuvere.mybalsamiq.com/mockups/4996772.png?key=3cfab793e75e6e3b7b3770b7157eeceabdde5109)
 2. System displays the administrators view
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4997512.png?key=2ecd5ca2657398da611d0502eaa242c8dbd8ce00)
 3. User enters the following information to the corresponding insertion fields:
   * Username
   * Email address
   * Password
   * Retyped password
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4997783.png?key=1e6215d45d7a94246a9724f53e9f1bbab70f5c1d)
 4. User creates the new account
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4997783.png?key=1e6215d45d7a94246a9724f53e9f1bbab70f5c1d)
 5. System saves the account data to the database
 6. System displays the new account information in the administrators view table
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4997783.png?key=1e6215d45d7a94246a9724f53e9f1bbab70f5c1d)
 
 ### Functional requirements covered:
 * 7. Only one admin (super admin) has to be able to create new admin accounts and delete them
