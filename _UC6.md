@@ -18,7 +18,7 @@ b) Password
 4. System redirects user to the logged in home page view
 
 ### Exeptions:
-2. User tries to log in with invalid data
+2. User tries to log in with invalid data<br>
 2.1 System prompts user with a message to correct his mistakes<br>
 2.2 User closes the pop-up<br>
 2.3 Steps 2.1 and 2.2 will be repeated until logging in is successful or use case 16 is triggered<br>
