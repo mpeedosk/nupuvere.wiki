@@ -27,15 +27,15 @@ Admin
 7. System displays a message to the user that the exercise has been successfully added
 
 ### Alternatives:
-**3.a User chooses "Multiple choices" exercise to be added**<br>
+**3.a User chooses "Multiple choices" exercise to be added** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20valik%20%C3%BCks%20%C3%B5ige?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)  <br> 
 3.a.1 User adds desired amount of answers to choose from <br>
 3.a.2 Admin selects the correct answer form the added exercises <br>
 
-**3.b User chooses "Multiple correct choices" exercise to be added** <br>
+**3.b User chooses "Multiple correct choices" exercise to be added** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20valik%20mitu%20%C3%B5iget?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae) <br>
 3.b.1 User adds desired amount of answers to choose from <br>
 3.b.2 User selects correct answers form the added exercises <br>
 
-**3.c User chooses "Ordering" exercise**<br>
+**3.c User chooses "Ordering" exercise** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20j%C3%A4rjestamine?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)<br>
 3.b.1 User adds desired amount of answers to choose from<br>
 3.b.2 User orders the added answers<br>
 
