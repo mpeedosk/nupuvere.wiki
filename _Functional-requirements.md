@@ -37,7 +37,7 @@
   2. User full name
   3. User score
 9. Admin has to have the ability to reset the annual leaderboard whenever it is needed [(UC10)](https://github.com/mpeedosk/nupuvere/wiki/_UC10)
-10. Users and admins have to be able to see annual and all-time leaderboard and their position in the leaderboard
+10. Users have to be able to see annual and all-time leaderboard and their position in the leaderboard
 11. The system has to allow user registration with a following user information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
   1. Username
   2. Full name
@@ -74,11 +74,15 @@
 18. User should be able to skip the current exercise and move on to the next one in the same difficulty level 
   - Skipping to the previous exercise can be done only through menu
 19. The system must allow registered and unregistered users to search for exercises using keywords*
-20. Admin has to be able to see following statistics:
+20. Admin has to be able to see following statistics: 
   1. How many times each exercise has been solved correctly
   2. How many times each exercise has been solved incorrectly
   3. How many attempts have made to solve the exercise
 21. Admin has to be able to export exercise content
 22. System must allow user to renew his password if he is unable to log in
-
+23. Admin has to be able to see annual and all-time leaderboards with the following information:
+  1. Users' usernames
+  2. Users' emails
+  3. Users' points
+  4. Users' position
 *Bonus requirement, implemented if enough time
