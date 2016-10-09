@@ -4,7 +4,7 @@
 User(Registered or unregistered)
 
 ### Preconditions:
-1. Exercises has been entered to the database
+1. Exercises have been entered to the database
 2. User has opened the homepage
 
 ### Postconditions:
