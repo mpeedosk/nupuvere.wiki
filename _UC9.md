@@ -8,8 +8,11 @@
 2. User is logged in automatically and redirected to the homepage 
 
 ### Main success scenario:
-1. User clicks on the create an account button
+1. User clicks on the create an account button[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4996512.png?key=570773c4a253bc2850a07c1018c96558f84ee9cb)
 2. System displays the registration form to the user
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4997442.png?key=f3d29ca8d88a1a2c5f712a48a407601aa12a3f74)
 3. User fills in the blanks with the following information:
 a) Username 
 b) First name
@@ -17,10 +20,17 @@ c) Last name
 d) Email address
 e) Password
 f) Retyped password
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4997442.png?key=f3d29ca8d88a1a2c5f712a48a407601aa12a3f74)
 4. System validates user’s data
 5. User clicks on the sign me up button
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4997442.png?key=f3d29ca8d88a1a2c5f712a48a407601aa12a3f74)
 6. System saves user’s data
 7. User is logged in and redirected to home page
+[mockup]
+(https://nupuvere.mybalsamiq.com/mockups/4996511.png?key=18b122570130c5127f14151459cdcf92ff2e02c9)
+
 
 ### Exceptions:
 **4.a User has chosen a username that already exists**<br>
