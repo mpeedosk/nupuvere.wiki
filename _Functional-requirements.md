@@ -37,7 +37,7 @@
   2. User full name
   3. User score
 9. Admin has to have the ability to reset the annual leaderboard whenever it is needed
-10. Users have to be able to see annual and all-time leaderboard and their position in the leaderboard.
+10. Users have to be able to see annual and all-time leaderboard and their position in the leaderboard
 11. The system has to allow user registration with a following user information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
   1. Username
   2. Full name
@@ -45,13 +45,14 @@
 12. The system has to allow registered user to log in with username and password [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
 13. Registered and unregistered users have to be able to see exercises content [(UC1)](https://github.com/mpeedosk/nupuvere/wiki/_UC1)
 14. Unregistered user should be unable to enter and see the answer of the exercise
-15. Registered user has to be able to answer exercises. 
-  1. System has to give 1 point if the question is answered correctly the first time user solves the exercise.
-  2. User can look at the hint of the exercise without losing the point.
+15. Registered user has to be able to answer to the exercises
+  1. System has to give 1 point if the question is answered correctly on the first time user solves the exercise
+  2. User can look at the hint of the exercise without losing the point
   2. System has to display the right answer to the user after he has solved the exercise correctly
-  3. In a case where the answer was incorrect system has to display the following  to the user:
+  3. In a case when the answer was incorrect, system has to display the following notification to the user:
     - Try Again
-  4. If user has solved the exercise incorrectly he now has an option to look the correct answer and also cannot receive a point for the exercise
+  4. In a case when user has solved the exercise incorrectly he will have an option to look at the correct answer
+    4.1 If user chooses to look at the correct answer he will be unable to receive a point for that exercise from then on
 16. Registered user should see which exercises they have already solved ([UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
 17. User (and unregistered user) have to be able to choose exercises from different categories ([UC1](https://github.com/mpeedosk/nupuvere/wiki/_UC1), [UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
   1. Categories should be following:
@@ -79,4 +80,4 @@
 21. Admin has to be able to export exercise content
 22. System must allow user to renew his password if he is unable to log in
 
-*Bonus requirement, implemented if enough time.
+*Bonus requirement, implemented if enough time
