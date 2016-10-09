@@ -154,7 +154,7 @@
   - Estimate - `20 minutes`
 * Automated tests 
   - Helbe-Laura, Alo
-  - Estimate - `20 minutes`
+  - Estimate - `8 hours`
 * Verify non-functional requirements 
   - team
   - Estimate - `2 hours`
