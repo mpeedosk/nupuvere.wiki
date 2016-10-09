@@ -71,8 +71,8 @@
     - Easy
     - Medium
     - Hard
-18. User should be able to skip exercises
-  - Going back to the previous exercise can be done through difficulty level menu
+18. User should be able to skip the current exercise and move on to the next one in the same difficulty level 
+  - Skipping to the previous exercise can be done only through menu
 19. The system must allow registered and unregistered users to search for exercises using keywords*
 20. Admin has to be able to see following statistics:
   1. How many times each exercise has been solved correctly
