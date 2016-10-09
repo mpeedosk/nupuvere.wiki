@@ -12,12 +12,11 @@
 * Use case 12: Solving a chosen exercise
 * Use case 13: Skipping a chosen exercise
 * Use case 14: Searching for the specific exercise
-* Use case 15: Exporting the exercise pack
-* [Use case 16: Password renewal](https://github.com/mpeedosk/nupuvere/wiki/_UC16)
-* [Use case 17: Adding new categories](https://github.com/mpeedosk/nupuvere/wiki/_UC17)
-* [Use case 18: Making a hidden exercise visible](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
-* [Use case 19: Deleting an existing admin account](https://github.com/mpeedosk/nupuvere/wiki/_UC19)
-* [Use case 20: Beholding the leader board view (as user)](https://github.com/mpeedosk/nupuvere/wiki/_UC20)
-* [Use case 21: Changing categories' order](https://github.com/mpeedosk/nupuvere/wiki/_UC21)
+* [Use case 15: Password renewal](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
+* [Use case 16: Adding new categories](https://github.com/mpeedosk/nupuvere/wiki/_UC16)
+* [Use case 17: Making a hidden exercise visible](https://github.com/mpeedosk/nupuvere/wiki/_UC17)
+* [Use case 18: Deleting an existing admin account](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
+* [Use case 19: Beholding the leader board view (as user)](https://github.com/mpeedosk/nupuvere/wiki/_UC19)
+* [Use case 20: Changing categories' order](https://github.com/mpeedosk/nupuvere/wiki/_UC20)
 
 
