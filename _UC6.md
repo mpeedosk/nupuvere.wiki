@@ -10,12 +10,12 @@ Registered user or admin
 2. User is logged in
 
 ### Main success scenario:
-1. User fills in the blanks with the following information:
+1. User fills in the blanks with the following information: - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/Esileht?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 a) Username
 b) Password
 2. User clicks log in 
 3. System accepts input data and validates it
-4. System redirects user to the logged in home page view
+4. System redirects user to the logged in home page view - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/Esileht%20sisselogitud?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 
 ### Exeptions:
 2. User tries to log in with invalid data<br>
