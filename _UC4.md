@@ -18,7 +18,7 @@ Admin
 6. User confirms his changes and system saves the exercise to the database
 7. System displays a message to the user that the exercise has been successfully updated
 
-### Exception:
+### Exceptions:
 **6.a User does not confirm the changes**<br>
 6.a.1 System does not update the data<br>
 
