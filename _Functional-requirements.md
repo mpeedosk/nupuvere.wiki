@@ -72,14 +72,14 @@
     - Easy
     - Medium
     - Hard
-18. User should be able to skip the current exercise and move on to the next one in the same difficulty level 
-  - Skipping to the previous exercise can be done only through menu [(UC13)](https://github.com/mpeedosk/nupuvere/wiki/_UC13)
+18. User should be able to skip the current exercise and move on to the next one in the same difficulty level  [(UC13)](https://github.com/mpeedosk/nupuvere/wiki/_UC13)
+  - Skipping to the previous exercise can be done only through menu
 19. The system must allow registered and unregistered users to search for exercises using keywords* [(UC14)](https://github.com/mpeedosk/nupuvere/wiki/_UC14)
 20. Admin has to be able to see following statistics: 
   1. How many times each exercise has been solved correctly
   2. How many times each exercise has been solved incorrectly
   3. How many attempts have made to solve the exercise
-21. Admin has to be able to export exercise content
+21. Admin has to be able to export exercise content in XML format
 22. System must allow users and admins to renew their passwords if they are unable to log in [(UC15)](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
 23. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
 
