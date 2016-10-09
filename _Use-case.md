@@ -8,7 +8,7 @@
 * [Use case 8: Creating a new admin account](https://github.com/mpeedosk/nupuvere/wiki/_UC8)
 * [Use case 9: Creating a new user account](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
 * [Use case 10: Resetting the annual leader board](https://github.com/mpeedosk/nupuvere/wiki/_UC10)
-* Use case 11: Beholding the leader board view
+* [Use case 11: Beholding the leader board view](https://github.com/mpeedosk/nupuvere/wiki/_UC11)
 * Use case 12: Solving a chosen exercise
 * Use case 13: Skipping a chosen exercise
 * Use case 14: Searching for the specific exercise
