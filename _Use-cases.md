@@ -1,4 +1,4 @@
-* [Use case 1: User can choose exercise](_UC1)
+* [Use case 1: User can choose an exercise to be solved](_UC1)
 * [Use case 2: Registered user sees which exercises he has solved](_UC2)
 * [Use case 3: Adding a new exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
 * [Use case 4: Updating an existing exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC4)
