@@ -5,17 +5,16 @@
 3. The system must support the latest version of the most common browsers, e.g. Chrome, Internet Explorer and Firefox
 4. The system should have basic keyboard support, i.e. submitting question answers with enter key, switching between different text boxes with tab key
 5. The system must be also fitted for using on smartphone or tablet
+6. Each exercise should have buttons for: submitting, additional resources, showing the solution, moving to the next exercise, moving to the last exercise 
+
 # Usability
 1. All users will be able to use the system without requiring assistance
 2. The system must be usable by young children (aged 6-7)
 3. All exercises should be accessible with no more than 3 clicks
 4. The system should encouragingly inform the user when a wrong answer is submitted
+
 # Availability
-1. System is free to use for everyone
+1. System is free to use for everyone at any time
+
 # Safety
 1. System must maintain the connection between exercise and category when category is accidentally removed and then added again
-
-
-
-
-4. Each exercise should have buttons for: submitting, additional resources, showing the solution, moving to the next exercise, moving to the last exercise 
