@@ -85,4 +85,5 @@
   2. Users' emails
   3. Users' points
   4. Users' position<br>
+24. Admin has to be able to add new exercise categories to the system and choose their order ([UC17](https://github.com/mpeedosk/nupuvere/wiki/_UC17))
 *Bonus requirement, implemented if enough time
