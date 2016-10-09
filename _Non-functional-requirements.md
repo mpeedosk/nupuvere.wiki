@@ -13,10 +13,14 @@
   - Checking system manualy if it displays buttons for mentioned actions
 
 # Usability
-1. All users will be able to use the system without requiring assistance
+1. 95% of users will be able to use the system without requiring assistance
+  - We will monitor 10 users from different age groups and record their actions
 2. The system must be usable by young children (aged 6-7)
+  - We will monitor 10 users from children age group and record their actions
 3. All exercises should be accessible with no more than 3 clicks
+  - System will be tested manually and actions will be recorded
 4. The system should encouragingly inform the user when a wrong answer is submitted
+  - At the end of monitoring sampel users they fill questionnaire about usability and satisfaction
 
 # Availability
 1. System is free to use for everyone at any time
