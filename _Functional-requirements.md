@@ -52,7 +52,7 @@
   3. In a case when the answer was incorrect, system has to display the following notification to the user:
     - Try Again
   4. In a case when user has solved the exercise incorrectly he will have an option to look at the correct answer
-    4.1 If user chooses to look at the correct answer he will be unable to receive a point for that exercise from then on
+    - If user chooses to look at the correct answer he will be unable to receive a point for that exercise from then on
 16. Registered user should see which exercises they have already solved ([UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
 17. User (and unregistered user) have to be able to choose exercises from different categories ([UC1](https://github.com/mpeedosk/nupuvere/wiki/_UC1), [UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
   1. Categories should be following:
