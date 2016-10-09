@@ -19,8 +19,11 @@ System has displayed desired detailed exercise to the user
 5. System displays the selected exercise to the user in detail
 
 ### Exceptions:
-1. If there are no exercises in a selected age group, system displays a correspondent message to the user
-2. If there are no exercises in a desired difficulty level, system displays a correspondent message to the user
+**1.a There are no exercises in a selected age group**<br>
+1.a.1 System displays a correspondent message to the user<br>
+
+**1.b There are no exercises in a desired difficulty level**<br>
+1.b.1 System displays a correspondent message to the user<br>
 
 ### Functional requirements covered:
 * 15. User (and unregistered user) have to be able to choose exercises from different categories
