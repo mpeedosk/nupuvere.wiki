@@ -80,7 +80,7 @@
   3. How many attempts have made to solve the exercise
 21. Admin has to be able to export exercise content
 22. System must allow user to renew his password if he is unable to log in
-23. Admin has to be able to see annual and all-time leaderboards with the following information:
+23. Admin has to be able to see annual and all-time leaderboards with the following information: [(UC11)](https://github.com/mpeedosk/nupuvere/wiki/_UC11)
   1. Users' usernames
   2. Users' emails
   3. Users' points
