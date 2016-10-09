@@ -11,7 +11,7 @@
   4. Exercises have to have :
     - an associated category added to it
     - a difficulty level added to it
-    - additional resources added to it
+    - additional resources added to it (hints)
     - an associated author
     - related tags
   5. Admin has to be able to add multiple pictures to one exercise
