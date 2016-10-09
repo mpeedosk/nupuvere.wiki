@@ -10,7 +10,8 @@ Super admin
 2. System has saved new admin account information to the database
 
 ### Main success scenario:
-1. User chooses administrators view from the menu
+1. User chooses administrators view from the menu [mockup]
+(https://nupuvere.mybalsamiq.com/projects/nupuvere/Esileht%20-%20administraator)
 2. System displays the administrators view
 3. User enters the following information to the corresponding insertion fields:
   * Username
