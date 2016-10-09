@@ -125,4 +125,24 @@
   - Estimate - `2 hours (30min each week)`
 
 ### 4th Iteration
-* Finalize everything
+* Increasing the application functionality to 100%
+  - Team
+  - Estimate - `20 hours`
+* Release notes 
+  - Martin Peedosk, Martin Liba
+  - Estimate - `20 minutes`
+* Automated tests 
+  - Helbe-Laura, Alo
+  - Estimate - `20 minutes`
+* Verify non-functional requirements 
+  - team
+  - Estimate - `2 hours`
+* Ensure that build process is executable 
+  - Martin Peedosk, Martin Liba
+  - Estimate - `30 minutes`
+* Ensure Collaboration infrastructure is working
+  - Martin Liba
+  - Estimate - `2 hours (30min each week)`
+* Response to the review
+  - team
+  - Estimate - `1,5 hours`
