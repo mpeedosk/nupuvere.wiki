@@ -1,4 +1,8 @@
+* [Build process and deployment](https://github.com/mpeedosk/nupuvere/wiki/_deployment)
+* [Continuous Integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
+* [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
 * [Use cases](https://github.com/mpeedosk/nupuvere/wiki/_Use%20case)
 * [Mockups](https://github.com/mpeedosk/nupuvere/wiki/_Mockups)
-* [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
+* [Scope](https://github.com/mpeedosk/nupuvere/wiki/_Project%20plan)
 * [Release notes](https://github.com/mpeedosk/nupuvere/wiki/_Release%20notes)
+
