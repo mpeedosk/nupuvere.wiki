@@ -1,4 +1,4 @@
-* [Build process and deployment](https://github.com/mpeedosk/nupuvere/wiki/_deployment)
+* [Build process and deployment](https://github.com/mpeedosk/nupuvere/blob/master/README.md)
 * [Continuous Integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
 * [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
 * [Use cases](https://github.com/mpeedosk/nupuvere/wiki/_Use%20case)
