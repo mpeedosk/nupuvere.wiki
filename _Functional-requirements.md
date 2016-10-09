@@ -79,12 +79,12 @@
   2. How many times each exercise has been solved incorrectly
   3. How many attempts have made to solve the exercise
 21. Admin has to be able to export exercise content
-22. System must allow users and admins to renew his password if he is unable to log in [(UC16)](https://github.com/mpeedosk/nupuvere/wiki/_UC16)
+22. System must allow users and admins to renew his password if he is unable to log in [(UC15)](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
 23. Admin has to be able to see annual and all-time leaderboards with the following information: [(UC11)](https://github.com/mpeedosk/nupuvere/wiki/_UC11)
   1. Users' usernames
   2. Users' emails
   3. Users' points
   4. Users' position<br>
-24. Admin has to be able to add new exercise categories to the system and choose their order ([UC17](https://github.com/mpeedosk/nupuvere/wiki/_UC17), [UC21](https://github.com/mpeedosk/nupuvere/wiki/_UC21))<br>
+24. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
 
 *Bonus requirement, implemented if enough time
