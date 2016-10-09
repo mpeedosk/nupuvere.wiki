@@ -99,9 +99,30 @@
   - Estimate - `1.5 hours (30min each week)`
 
 ### 3rd Iteration
-* Increasing the application functionality
-  - Team
-  - Estimate - `40 hours`
+* Create the registration page
+  - Alo Vals 
+  - Estimate - `4 hours`
+* Implement password renewal
+  - Martin Liba
+  - Estimate - `6 hours`
+* Implement highscore board
+  - Helbe-Laura Nikitkina
+  - Estimate - `4 hours`
+* Implement different exercise views
+  - Martin Peedosk
+  - Estimate - `15 hours`
+* Implement admin authentication
+  - Martin Peedosk
+  - Estimate - `3 hours`
+* Create admin page view
+  - Alo Vals, Martin Liba
+  - Estimate `5 hours`
+* Adjust pages to fit different resolutions
+  - Alo Vals, Martin Liba, Helbe-Laura Nikitkina
+  - Estiamte `7 hours`
+* Checking the correct answer
+  - Martin Peedosk
+  - Estimate `10 hours`
 * Build process
   - Martin Peedosk
   - Estimate - `2 hours`
@@ -113,7 +134,7 @@
   - Estimate - `2 hours (30min each week)`
 * Finalizing requirements
   - Team
-  - Estimate - `2 hours`
+  - Estimate - `7 hours`
 * Scope
   - Martin Liba, Alo Vals
   - Estimate - `3 hours`
