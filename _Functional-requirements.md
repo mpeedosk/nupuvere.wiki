@@ -31,7 +31,7 @@
 4. Admin has to be able to delete an existing exercise [(UC5)](https://github.com/mpeedosk/nupuvere/wiki/_UC5)
 5. Admin has to be able to see different exercises in the system and their content
 6. Admin has to be able to log in to the system with his information
-7. Only one admin has to be able to create new admin accounts and delete them
+7. Only one admin (super admin) has to be able to create new admin accounts and delete them
 8. Admin has to have an access to the leaderboard's following information:
   1. User email
   2. User full name
