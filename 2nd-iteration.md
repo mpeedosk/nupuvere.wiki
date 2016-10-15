@@ -6,4 +6,5 @@
 * [Mockups](https://github.com/mpeedosk/nupuvere/wiki/_Mockups)
 * [Scope](https://github.com/mpeedosk/nupuvere/wiki/_Project%20plan#scope)
 * [Release notes](https://github.com/mpeedosk/nupuvere/wiki/Release%20notes)
+* [Database model](https://github.com/mpeedosk/nupuvere/wiki/db)
 
