@@ -18,5 +18,5 @@
 * [Report](https://drive.google.com/file/d/0B_OeK8V3ZGj8dHhPaVNFbzBpa3c/view?usp=sharing)
 
 **3. November**- 12.00
-* 90min
+* 1h 30min
 * [Report](https://drive.google.com/file/d/0B9Onh3nyEGnaMUFreGQ3Y1dzV00/view?usp=sharing)
