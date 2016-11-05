@@ -42,3 +42,5 @@
  - User who has administrator rights will delete category and then adds it again. Result will be recorded
 2. System must not crash when invalid input is inserted
  - There will be automated tests to see how system behaves
+3. System must not allow uploading wrong file format e.g. administrator uploading .exe file as image file
+  - Manual testing with different file formats
