@@ -16,13 +16,14 @@ Admin
 4. System displays the exercise insertion page - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande+lisamine+-+tekstiline+numbriline?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 5. User enters the following information to the correspondent insertion fields:
   * Title
+  * Exercise author
   * Content
+  * Exercise solution
+  * Hint
+  * Exercise answer(s)
   * Category
   * Age group
   * Difficulty level
-  * Correct answer
-  * Exercise author
-  * Keywords
 6. User confirms his choices and system saves the exercise to the database
 7. System displays a message to the user that the exercise has been successfully added
 
