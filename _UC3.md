@@ -10,11 +10,11 @@ Admin
 2. System has saved all of the inserted data to the database
 
 ### Main success scenario:
-1. User chooses Exercise view on the menu - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/admin%20-%20%C3%BClesanded?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
+1. User chooses Exercise view from the menu - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/admin%20-%20%C3%BClesanded?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
 2. System displays the exercise view page with a list of all the inserted exercises and displays links to add new ones
 3. User chooses "Textual/Numeric" exercise to be added
 4. System displays the exercise insertion page - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande+lisamine+-+tekstiline+numbriline?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)
-5. User enters the following information to the correspondent insertion fields:
+5. User enters the following information to the correspondent fields:
   * Title
   * Exercise author
   * Content
@@ -30,13 +30,13 @@ Admin
 ### Alternatives:
 **3.a User chooses "Multiple choices" exercise to be added** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20valik%20%C3%BCks%20%C3%B5ige?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)  <br> 
 3.a.1 User adds desired amount of answers to choose from <br>
-3.a.2 Admin selects the correct answer form the added exercises <br>
-
-**3.b User chooses "Multiple correct choices" exercise to be added** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20valik%20mitu%20%C3%B5iget?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae) <br>
+3.a.2 User selects the correct answer from the added answers <br>
+USECASE WILL CONTINUE::..... 
+**3.b User chooses "Multiple correct choices" exercise to be added** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20valik%20mitu%20%C3%B5iget?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae) _*Will be implemented in 4th iteration_<br>
 3.b.1 User adds desired amount of answers to choose from <br>
-3.b.2 User selects correct answers form the added exercises <br>
+3.b.2 User selects correct answers form the added answers <br>
 
-**3.c User chooses "Ordering" exercise** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20j%C3%A4rjestamine?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)<br>
+**3.c User chooses "Ordering" exercise** - [mockup](https://nupuvere.mybalsamiq.com/projects/nupuvere/prototype/%C3%9Clesande%20lisamine%20-%20j%C3%A4rjestamine?key=03b291064cf7d9efa7d4c94057c6dd7d87d9c6ae)  _*Will be implemented in 4th iteration_<br>
 3.b.1 User adds desired amount of answers to choose from<br>
 3.b.2 User orders the added answers<br>
 
