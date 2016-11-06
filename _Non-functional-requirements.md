@@ -23,19 +23,19 @@
   - At the end of monitoring sampel users they fill questionnaire about usability and satisfaction
 5. The system should give feedback when (Questionnaire about usability and satisfaction wich is filled by sample users and sample administrators):
   - Hint button is clicked (displays hints)
-  - Answer button ise clicked (Should warn before showing aswer that exercise won't give points if aswer is checked)
+  - Answer button is clicked (Should warn before showing answer that exercise will not give points if answer is checked)
   - Answer is checked (Should say that points are not given for this exercise) 
   - Any button is clicked (Shows visual animation so user understands that button is clicked and user has control)
-  - Mouse is hoovered over webpage logo (Logo animation)
-  - Mouse is hoovered over menu categories (Menu animation)
-  - Help button (?) is clicked (System should provide appropriate information and help)
+  - Mouse is hovered over webpage logo (Logo animation)
+  - Mouse is hovered over menu categories (Menu animation)
+  - Help button (?) is clicked (System should provide helpful information)
   - Admin clicks "Apply changes" button
-  - Admin hoovers over admin page list elements
-  - Admin hoovers over admin page menu categories
+  - Admin hovers over admin page list elements
+  - Admin hovers over admin page menu categories
 
 # Availability
 1. System may be unavailable at most  2 hours per week
- - This can be checked by analyzing system up-time from the server logs
+ - This can be checked by analysing system up-time from the server logs
 
 # Safety
 1. System must maintain the connection between exercise and category when category is accidentally removed and then added again
