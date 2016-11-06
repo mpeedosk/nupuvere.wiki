@@ -167,3 +167,5 @@
 * Response to the review
   - team
   - Estimate - `1,5 hours`
+
+A more detailed list can be found in the Issues page under the corresponding milestone.
