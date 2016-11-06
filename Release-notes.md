@@ -11,7 +11,6 @@
   - [Use case 16:](https://github.com/mpeedosk/nupuvere/wiki/_UC16) Adding new categories (admin)
   - [Use case 20:](https://github.com/mpeedosk/nupuvere/wiki/_UC20) Changing categories' order (admin)
   - [Use case 21:](https://github.com/mpeedosk/nupuvere/wiki/_UC21) Beholding the exercises information view (admin)
-* 
 
 **Known bugs:**  
 * Logo and contact information are not aligned [Issue #86](https://github.com/mpeedosk/nupuvere/issues/86)
