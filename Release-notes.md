@@ -3,7 +3,7 @@
 **New features:**
 * Core functionality:
   - [Use case 1:](https://github.com/mpeedosk/nupuvere/wiki/_UC1) User chooses an exercise to be solved
-  - [Use case 3:](https://github.com/mpeedosk/nupuvere/wiki/_UC3) Adding a new exercise (admin)
+  - [Use case 3:](https://github.com/mpeedosk/nupuvere/wiki/_UC3) Adding a new exercise (admin) (currently only textual/numeric and multiple choice with one correct)
   - [Use case 4:](https://github.com/mpeedosk/nupuvere/wiki/_UC4) Updating an existing exercise (admin)
   - [Use case 5:](https://github.com/mpeedosk/nupuvere/wiki/_UC5) Deleting an existing exercise (admin)
   - [Use case 12:](https://github.com/mpeedosk/nupuvere/wiki/_UC12) Solving a chosen exercise
@@ -22,3 +22,5 @@
 * Notification about receiving a point is not displayed when solving a multiple choice question [Issue #82](https://github.com/mpeedosk/nupuvere/issues/82)
 * Answer is not saved when inserting textual/numeric exercise [Issue #81](https://github.com/mpeedosk/nupuvere/issues/81)
 * Answer is not saved when inserting textual/numeric exercise [Issues #80](https://github.com/mpeedosk/nupuvere/issues/80)
+* Mobile view is not ready
+* Heroku problems (since heroku's filesystem is read-only, uploading images works a bit weird)
