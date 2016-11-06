@@ -93,6 +93,6 @@
 21. Admin has to be able to export exercise content in XML format
 22. System must allow users and admins to renew their passwords if they are unable to log in [(UC15)](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
 23. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
-24. Admin has to be able to chose homepage pictures
+24. Admin has to be able to choose homepage pictures
 
 *Bonus requirement, implemented if enough time
