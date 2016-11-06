@@ -1,29 +1,40 @@
 1. Admin has to be able to enter new exercises to the system [(UC3)](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
-  1. Adding an exercise can be made in a following way:
-    - Textual exercises
+  1. Allowed exercise types:
+    - Textual exercises or numeric exercises
     - Textual and pictorial exercises
+    - Multiple choice exercises (one or many correct)
+    - Ordering exercises
   2. Admin has to add a correct answer to the exercise
   3. Adding the answer can be made in a following way:
     - Textual answers
     - Multiple choice answers (one or many correct)
     - Numerical answers
     - Ordering answers
-  4. Exercises have to have :
+  4. Exercises have to have (mandatory):
+    - a title
+    - content
+    - correct answer(s)
     - an associated category added to it
     - a difficulty level added to it
-    - additional resources added to it (hints)
-    - an associated author
-    - related tags
+    - related tags*
   5. Admin has to be able to add multiple pictures to one exercise
   6. Admin has to be able to add subtitles to the added pictures in one exercise for referencing purposes
+  7. Admin can add additional information such as:
+    - hints (additional resources)
+    - solution
+    - author
 2. Admin has to be able to update existing exercises [(UC4)](https://github.com/mpeedosk/nupuvere/wiki/_UC4)
   1. Following items can be updated in the exercise:
-    - Text
+    - Content
+    - Title
+    - Creator
     - Category
+    - Age group
+    - Solution
     - Answer
     - Difficulty level
     - Additional resources
-    - Related keywords
+    - Related keywords*
     - Pictures and their subtitles
 3. Admin has to be able to hide existing exercises [(UC7)](https://github.com/mpeedosk/nupuvere/wiki/_UC7)
   1. Admin should be able to edit hidden exercises
@@ -39,11 +50,11 @@
   4. Position in the leaderboard
 9. Admin has to have the ability to reset the annual leaderboard whenever it is needed [(UC10)](https://github.com/mpeedosk/nupuvere/wiki/_UC10)
 10. Users have to be able to see annual and all-time leaderboard and their position in the leaderboard [(UC19)](https://github.com/mpeedosk/nupuvere/wiki/_UC19)
-11. The system has to allow user registration with a following user information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
+11. System has to allow user registration with a following user information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
   1. Username
   2. Full name
   3. e-mail address
-12. The system has to allow registered user to log in with username and password [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
+12. System has to allow registered user to log in with a username and password [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
 13. Registered and unregistered users have to be able to see exercises content and additional resources(hints) attached to them [(UC1)](https://github.com/mpeedosk/nupuvere/wiki/_UC1)
 14. Unregistered user should be unable to enter and see the answer of the exercise
 15. Registered user has to be able to solve the exercises [(UC12)](https://github.com/mpeedosk/nupuvere/wiki/_UC12)
@@ -82,5 +93,6 @@
 21. Admin has to be able to export exercise content in XML format
 22. System must allow users and admins to renew their passwords if they are unable to log in [(UC15)](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
 23. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
+24. Admin has to be able to chose homepage pictures
 
 *Bonus requirement, implemented if enough time
