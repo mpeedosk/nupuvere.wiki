@@ -1,4 +1,5 @@
 * [Build process and deployment](https://github.com/mpeedosk/nupuvere/blob/master/README.md)
+* [Automated tests](https://github.com/mpeedosk/nupuvere/wiki/_Automated%20tests)
 * [Continuous Integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
 * [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
 * [Non-functional requirements](_Non-functional requirements)
