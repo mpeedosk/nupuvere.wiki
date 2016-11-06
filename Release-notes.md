@@ -13,6 +13,7 @@
   - [Use case 21:](https://github.com/mpeedosk/nupuvere/wiki/_UC21) Beholding the exercises information view (admin)
 * New menu and logo design
 * System notifies user after activities
+* Admin can from now on choose what pictures are displayed on the homepage
 
 **Known bugs:**  
 * Logo and contact information are not aligned [Issue #86](https://github.com/mpeedosk/nupuvere/issues/86)
