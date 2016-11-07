@@ -6,4 +6,6 @@ The covered use cases are:
   - [Use case 3:](https://github.com/mpeedosk/nupuvere/wiki/_UC3) Adding a new exercise (admin)
   - [Use case 12:](https://github.com/mpeedosk/nupuvere/wiki/_UC12) Solving a chosen exercise
 
+Overall there are 23 tests with 164 assertions.
+
 The tests can be ran on demand by entering the command `phpunit` on the command line, while in the project root directory.
