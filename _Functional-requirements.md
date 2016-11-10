@@ -16,7 +16,7 @@
     - correct answer(s)
     - an associated category added to it
     - a difficulty level added to it
-    - related tags*
+    - related keywords*
   5. Admin has to be able to add multiple pictures to one exercise
   6. Admin has to be able to add subtitles to the added pictures in one exercise for referencing purposes
   7. Admin can add additional information such as:
