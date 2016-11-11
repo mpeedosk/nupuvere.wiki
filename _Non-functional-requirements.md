@@ -1,4 +1,4 @@
-# Perfomance
+# Performance
 1. The system must support the following resolutions: from 320x480 to 1920x1080
   - Testing will be performed on developer tools like Chrome browser extension "Resolution test"
 2. The system must be capable of handling at least 5000 users (not concurrent)
