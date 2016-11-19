@@ -1,5 +1,9 @@
 # Merchants-registration-and-billing project peer review
 
+* Code review
+* Installation Test
+* Acceptance Test
+
 ## Code review
 
 
