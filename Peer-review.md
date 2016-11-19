@@ -13,3 +13,5 @@ When we registered the second time then after clicking "Liitu", confirmation of 
 
 So there is a bug in this use case, because the first time "pole kodu" was displayed, although, the page was created. Other postconditons worked as described in the use case. 
 
+**Use case: Administrator checks bills and CO's** - When preconditions were fulfilled, then it was very difficult to find the "kliendid ja arved" button, because the icon does not describe "kliendid ja arved" so that it could be quickly recognized. The icon seems to describe "settings" page instead of "kliendid ja arved". Also when hovering over the icon, describing text "kliendid ja arved", was not displayed. 
+ Otherwise the use case is implemented.
