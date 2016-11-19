@@ -12,7 +12,7 @@
 
 * Intermediate demo day `19 October`
 * Select a project to peer-review `12 November`
-* Peer reviews due `21 November`
+* [Peer review](https://github.com/mpeedosk/nupuvere/wiki/Peer-review) due `21 November`
 * Peer-review responses due `5 December`
 * Final Demo Day `14 December`
 
