@@ -11,9 +11,14 @@ In this peer review the following is examined. We are conducting our analysis ac
 
 
 ## Installation Test
-Followed steps from build process and deployment and got the application up and running succesfully.
+Followed steps from build process and deployment and got the application up and running successfully.
 
 ## Acceptance Test
+We are assessing the two use cases and related functional requirements to these use cases that are described in the release notes. 
+
+One problem is that it is unclear what are the core use cases. We recommend to describe this in the wiki.
+
+
 **Use case: Registering an account** - When we registered for the first time by following the steps in the use case, after clicking "Liitu" only "pole kodu" was displayed and it was confusing, if the registration worked or not. Only after opening the url, where our page is supposed to be, we could confirm that the page was created.
 
 When we registered the second time then after clicking "Liitu", confirmation of the succesful registration was displayed, and we understood right away that the page was created. 
