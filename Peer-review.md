@@ -1,6 +1,6 @@
 # Merchants-registration-and-billing project peer review
 
-Here is the peer review of the project Merchants-registration-and-billing. This projects purpose is to upgrade the existing page http://tarkvara.melram.ee/liitumine/ and main goal is to automate the page creation and to provide instant billing for it by implementing a bank link. Additional goal of this project is to redesign the search page so it is in accordance with good user interface design guidelines.
+Here is the peer review of the project Merchants-registration-and-billing. This projects purpose is to upgrade the existing page http://soodustused.liige.ee/ and main goal is to automate the page creation and to provide instant billing for it by implementing a bank link. Additional goal of this project is to redesign the search page so it is in accordance with good user interface design guidelines.
 
 In this peer review the following is examined.
 * Code review
