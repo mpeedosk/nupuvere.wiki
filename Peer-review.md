@@ -24,8 +24,7 @@ One problem is that it is unclear what are the core use cases. We recommend to d
 
 When we registered the second time then after clicking "Liitu", confirmation of the succesful registration was displayed, and we understood right away that the page was created. 
 
-So there is a bug in this use case, because the first time "pole kodu" was displayed, although, the page was created. Other postconditons worked as described in the use case. <br>
-
+So there is a bug in this use case, because the first time "pole kodu" was displayed, although, the page was created. Other postconditons worked as described in the use case. <br><br>
 2. Registration process does not handle refusal of the Terms and Conditions, nor is this described in the use case and functional requirements. We highly recommend changing this field to mandatory due to possible legal issues in the future. Doing this will also make it needless to handle this in the use case and functional requirements. <br>
 
 **Use case: Administrator checks bills and CO's** - When preconditions were fulfilled, then it was very difficult to find the "kliendid ja arved" button, because the icon does not describe "kliendid ja arved" so that it could be quickly recognized. The icon seems to describe "settings" page instead of "kliendid ja arved". Also when hovering over the icon, describing text "kliendid ja arved", was not displayed. We recommend to find a better icon for that button and perhaps also add describing text. No other problems were found with this use case.
