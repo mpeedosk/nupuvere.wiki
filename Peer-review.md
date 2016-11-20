@@ -8,7 +8,7 @@ In this peer review the following is examined. We are conducting our analysis ac
 * Acceptance Test
 
 ## Code review
-Some good recommendations:
+**Some good recommendations:**<br>
 1. In a case where the function purpose is unclear we recommend writing comments before the function.<br>
 2. Variables should be defined in one specific language for greater clarity (i.e not in Estonian and in English).<br>
 3. Variable names should be defined only in one following style: camelCase or snake_case.<br>
