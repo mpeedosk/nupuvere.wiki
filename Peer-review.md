@@ -14,14 +14,14 @@ In this peer review the following is examined. We are conducting our analysis ba
 2. Variables should be defined in one specific language for greater clarity (i.e not in Estonian and in English).<br>
 3. Variable names should be defined only in one following style: camelCase or snake_case.<br>
 4. Keep the amount of empty lines to the minimum.<br>
-5. Keeping commented-out code isn't really necessary, since CVS keeps old versions, so it should be safe to delete 
+5. Keeping commented-out code isn't really necessary, since CVS keeps old versions, so it should be safe to delete
 
 Other than that, we did not find any logic flaws or design errors. 
 
 ## Installation Test
 We found a minor problem, that in the link for XAMPP, the current version has already gone up to PHP 7.0.13. So in the wiki, there should be "PHP 7.0.9 or newer" or provide a link specifically for 7.0.9.
-****
-Following the steps in the build process and deployment we and got the application up and running successfully on both windows and linux platforms. 
+
+Following the steps in the build process and deployment, we and got the application up and running successfully on both windows and linux platforms. 
 
 ## Acceptance Test
 Since the local version of the code does not support sending emails, we used the test environment on the server.
