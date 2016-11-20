@@ -19,10 +19,12 @@ We are assessing the two use cases and related functional requirements to these 
 One problem is that it is unclear what are the core use cases. We recommend to describe this in the wiki.
 
 
-**Use case: Registering an account** - When we registered for the first time by following the steps in the use case, after clicking "Liitu" only "pole kodu" was displayed and it was confusing, if the registration worked or not. Only after opening the url, where our page is supposed to be, we could confirm that the page was created.
+**Use case: Registering an account** - 
+1. When we registered for the first time by following the steps in the use case, after clicking "Liitu" only "pole kodu" was displayed and it was confusing whether the registration worked or not. Only after opening the url, where our page is supposed to be, we could confirm that the page was created.
 
 When we registered the second time then after clicking "Liitu", confirmation of the succesful registration was displayed, and we understood right away that the page was created. 
 
 So there is a bug in this use case, because the first time "pole kodu" was displayed, although, the page was created. Other postconditons worked as described in the use case. 
+2. Registration process does not handle refusal of the Terms and Conditions, nor is this described in the use case and functional requirements. We highly recommend changing this field to mandatory due to possible legal issues in the future. Doing this will also make it needless to handle this in the use case and functional requirements. 
 
 **Use case: Administrator checks bills and CO's** - When preconditions were fulfilled, then it was very difficult to find the "kliendid ja arved" button, because the icon does not describe "kliendid ja arved" so that it could be quickly recognized. The icon seems to describe "settings" page instead of "kliendid ja arved". Also when hovering over the icon, describing text "kliendid ja arved", was not displayed. We recommend to find a better icon for that button and perhaps also add describing text. No other problems were found with this use case.
