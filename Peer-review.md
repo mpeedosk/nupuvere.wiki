@@ -15,7 +15,7 @@ In this peer review the following is examined. We are conducting our analysis ac
 4. Keep the amount of empty lines to the minimum.<br>
 
 ## Installation Test
-Followed steps from build process and deployment and got the application up and running successfully.
+Followed steps in build process and deployment and got the application up and running successfully.
 
 ## Acceptance Test
 We are assessing the two use cases and related functional requirements to these use cases that are described in the release notes. 
