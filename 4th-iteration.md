@@ -1,7 +1,7 @@
-* Application
-* Build process
-* Automated tests
-* Verifying non-functional requirements
-* Continuous integration
-* Release notes
-* Response to the review
+* [Application](https://github.com/mpeedosk/nupuvere/wiki/Application)
+* [Build process](https://github.com/mpeedosk/nupuvere/wiki/Build-process)
+* [Automated tests](https://github.com/mpeedosk/nupuvere/wiki/Automated-tests)
+* [Verifying non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/Verifying-non-functional-requirements)
+* [Continuous integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
+* [Release notes](https://github.com/mpeedosk/nupuvere/wiki/Release-notes-iteration-4)
+* [Response to the review](https://github.com/mpeedosk/nupuvere/wiki/Response-to-the-review)
