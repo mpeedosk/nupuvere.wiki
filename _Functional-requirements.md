@@ -66,7 +66,7 @@
   4. In a case when user has solved the exercise incorrectly he will have an option to look at the correct answer
     - If user chooses to look at the correct answer he will be unable to receive a point for that exercise from then on
   5. The system should ignore spaces and be case insensitive when comparing the answers
-16. Registered user should see which exercises they have already solved ([UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
+16. Registered user should see which exercises he has already solved ([UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
 17. User (and unregistered user) have to be able to choose exercises from different categories ([UC1](https://github.com/mpeedosk/nupuvere/wiki/_UC1), [UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
   1. Categories should be following:
     - Mathematics
