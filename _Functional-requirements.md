@@ -48,6 +48,7 @@
   2. User full name
   3. User score
   4. Position in the leaderboard
+  5. Username
 9. Admin has to have the ability to reset the annual leaderboard whenever it is needed [(UC10)](https://github.com/mpeedosk/nupuvere/wiki/_UC10)
 10. Users have to be able to see annual and all-time leaderboard and their position in the leaderboard [(UC19)](https://github.com/mpeedosk/nupuvere/wiki/_UC19)
 11. System has to allow user registration with a following user information: [(UC9)](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
