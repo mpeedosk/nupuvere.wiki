@@ -1,3 +1,7 @@
+## Version 0.4 - 4th iteration
+_TODO: Release notes. Release notes for the iteration are present. Reading the requirements gives input for testing the application - from the requirements it is clear what has been added or modified to the application since the last release and what bugs are fixed. If delivered functionality contains known bugs, those issues are highlighted in release notes._
+
+
 ## Version 0.3 - 3rd iteration
 
 **New features:**
