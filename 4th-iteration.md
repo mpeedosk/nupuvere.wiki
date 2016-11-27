@@ -3,5 +3,5 @@
 * [Automated tests](https://github.com/mpeedosk/nupuvere/wiki/Automated-tests)
 * [Verifying non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/Verifying-non-functional-requirements)
 * [Continuous integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
-* [Release notes](https://github.com/mpeedosk/nupuvere/wiki/Release-notes-iteration-4)
+* [Release notes](https://github.com/mpeedosk/nupuvere/wiki/Release-notes)
 * [Response to the review](https://github.com/mpeedosk/nupuvere/wiki/Response-to-the-review)
