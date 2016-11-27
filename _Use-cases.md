@@ -16,7 +16,7 @@
 * [Use case 16: Adding new categories [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC16)
 * [Use case 17: Making a hidden exercise visible](https://github.com/mpeedosk/nupuvere/wiki/_UC17) V
 * [Use case 18: Deleting an existing admin account](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
-* [Use case 19: Beholding the leader board view (as user)](https://github.com/mpeedosk/nupuvere/wiki/_UC19)
+* [Use case 19: Beholding the leader board view (as user)](https://github.com/mpeedosk/nupuvere/wiki/_UC19) V
 * [Use case 20: Changing categories' order [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC20)
 * [Use case 21: Beholding the exercises information view [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC21)
 
