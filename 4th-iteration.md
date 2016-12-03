@@ -1,5 +1,4 @@
 * [Application](https://github.com/mpeedosk/nupuvere/wiki/Application)
-* [Build process](https://github.com/mpeedosk/nupuvere/wiki/Build-process)
 * [Automated tests](https://github.com/mpeedosk/nupuvere/wiki/Automated-tests)
 * [Verifying non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/Verifying-non-functional-requirements)
 * [Continuous integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
