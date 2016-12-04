@@ -1,7 +1,7 @@
 ## Code review
 **We decided that:**
-- We do not clean the code up due to the lack of time.
-- Other points stated under the code review were more or less UI problems or bugs that we already knew existed and had already fixed or planned on fixing it during the 4th iteration. Some points such as: "The user account information is openly in UsersTableSeeders.php. Maybe it would be a good idea to not put the passwords in that form to the Github repository." we decided to ignore (not being a problem).
+- We fixed all the mixed camelCase and snake_case occurrences we could find. The naming convention we used for our project is described on [this site](http://developed.be/2013/08/21/laravel-naming-conventions/)
+- Other points stated under the code review were more or less UI problems or bugs that we already knew existed and had already fixed or planned on fixing it during the 4th iteration. Some points such as: "The user account information is openly in UsersTableSeeders.php. Maybe it would be a good idea to not put the passwords in that form to the Github repository." we decided to ignore (not being a problem, since this is all dummy data and the information is in the description anyway).
 
 ## Installation test
 **We decided that:**<br>
