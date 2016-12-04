@@ -1,7 +1,6 @@
 ## Version 0.4 - 4th iteration
-
 **New features:**
-* New functionality:
+* New functionalities:
   - [Use case 2:](https://github.com/mpeedosk/nupuvere/wiki/_UC2) Registered user sees which exercises he has solved
   - [Use case 6:](https://github.com/mpeedosk/nupuvere/wiki/_UC6) Logging in to the webpage
   - [Use case 7:](https://github.com/mpeedosk/nupuvere/wiki/_UC7) Hiding an existing exercise
@@ -14,8 +13,20 @@
   - [Use case 17:](https://github.com/mpeedosk/nupuvere/wiki/_UC17) Making a hidden exercise visible
   - [Use case 18:](https://github.com/mpeedosk/nupuvere/wiki/_UC18) Deleting an existing admin account 
   - [Use case 19:](https://github.com/mpeedosk/nupuvere/wiki/_UC19) Beholding the leader board view (as user)
+* Appropriate pop-up messages in Estonian
+* Admin can from now on change main page logo picture
+* Admin can from now on change contact information on main page
+*Admin can from now on add four types of exercises: textual or numeric, multiple choice one correctm multiple choice many correct and ordering exercises
+* Admin can from now on manipulate with main page menu categories:
+  * Add new category
+  * Choose the color of category
+  * Change color of category
+  * Change the order of categories
+  * Delete category
+* Admin can from now on import and export excersises from database as .xls file
+* Admin can from now on reset annual leaderboard
+* Admin can delete users
 
-* something else TODO
 
 **Known bugs:**  
 * TODO
