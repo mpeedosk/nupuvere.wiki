@@ -1,7 +1,7 @@
 ## Version 0.4 - 4th iteration
 
 **New features:**
-* Core functionality:
+* New functionality:
   - [Use case 2:](https://github.com/mpeedosk/nupuvere/wiki/_UC2) Registered user sees which exercises he has solved
   - [Use case 6:](https://github.com/mpeedosk/nupuvere/wiki/_UC6) Logging in to the webpage
   - [Use case 7:](https://github.com/mpeedosk/nupuvere/wiki/_UC7) Hiding an existing exercise
