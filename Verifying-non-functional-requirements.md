@@ -2,7 +2,7 @@
 ###Performance
 3. The system supports the latest version of the most common browsers Chrome and Firefox
   - System was tested with newest versions of common browsers: 
-Google Chrome version 49.0.2623.75 (64-bit) and above, Mozilla Firefox version 50.0 and above
+Google Chrome version 49.0.2623.75 (64-bit) and above, Mozilla Firefox version 50.0 (64-bit) and above
 4. The system has basic keyboard support, i.e. submitting question answers with enter key, switching between different text boxes with tab key
   - Manually tested the system
 
