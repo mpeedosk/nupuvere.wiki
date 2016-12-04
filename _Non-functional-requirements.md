@@ -23,18 +23,10 @@
   - System will be tested manually and actions will be recorded
 4. The system should encouragingly inform the user when a wrong answer is submitted
   - At the end of monitoring sampel users they fill questionnaire about usability and satisfaction
-5. The system should give feedback when (Questionnaire about usability and satisfaction which is filled by sample users and sample administrators):
-  - Any button is clicked (Shows visual animation so user understands that button is clicked and user has control)
-  - Mouse is hovered over webpage logo (Logo animation)
-  - Mouse is hovered over menu categories (Menu animation)
-  - Help button (?) is clicked (System should provide helpful information)
-  - Admin clicks "Apply changes" button
-  - Admin hovers over admin page list elements
-  - Admin hovers over admin page menu categories
-6. When user views the answer for an exercise, it should display "You cannot receive points..." message only if the user has not solved the exercise before and the user has not  already seen the answer.
-7. If the exercise does not have a solution, the solution box should not be displayed.
-8. In the exercise view, the side menu should display 4 previous, the current exercisse and 4 next exercises (if exists)
-9. The exercise side menu should not be displayed on mobile and tablet
+5. When user views the answer for an exercise, it should display "You cannot receive points..." message only if the user has not solved the exercise before and the user has not  already seen the answer.
+6. If the exercise does not have a solution, the solution box should not be displayed.
+7. In the exercise view, the side menu should display 4 previous, the current exercisse and 4 next exercises (if exists)
+8. The exercise side menu should not be displayed on mobile and tablet
 
 # Availability
 1. System may be unavailable at most 2 hours per week
