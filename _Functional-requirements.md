@@ -55,6 +55,7 @@
   1. Username
   2. Full name
   3. e-mail address
+  4. Password
 12. System has to allow registered user to log in with a username and password [(UC6)](https://github.com/mpeedosk/nupuvere/wiki/_UC6)
 13. Registered and unregistered users have to be able to see exercises content and additional resources(hints) attached to them [(UC1)](https://github.com/mpeedosk/nupuvere/wiki/_UC1)
 14. Unregistered user should be unable to enter and see the answer of the exercise
