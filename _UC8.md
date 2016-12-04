@@ -15,7 +15,7 @@ Super admin
 2. System displays the administrators view
 [mockup]
 (https://nupuvere.mybalsamiq.com/mockups/4997512.png?key=2ecd5ca2657398da611d0502eaa242c8dbd8ce00)
-3. User chooses to create a new admin account
+3. User chooses to create a new admin or moderator account
 4. User enters the following information to the corresponding insertion fields:
   * Username
   * Full name
@@ -34,4 +34,4 @@ Super admin
 (https://nupuvere.mybalsamiq.com/mockups/4997783.png?key=1e6215d45d7a94246a9724f53e9f1bbab70f5c1d)
 
 ### Functional requirements covered:
-* 7. Only one admin (super admin) has to be able to create new admin accounts and delete them
+* 7. Only super admins have to be able to create new admin or super admin accounts, modify and delete them
