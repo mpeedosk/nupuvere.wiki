@@ -6,7 +6,7 @@
 * [Use case 6: Logging in to the webpage](https://github.com/mpeedosk/nupuvere/wiki/_UC6) V
 * [Use case 7: Hiding an existing exercise](https://github.com/mpeedosk/nupuvere/wiki/_UC7) V
 * [Use case 8: Creating a new admin account](https://github.com/mpeedosk/nupuvere/wiki/_UC8)
-* [Use case 9: Creating a new user account](https://github.com/mpeedosk/nupuvere/wiki/_UC9)
+* [Use case 9: Creating a new user account](https://github.com/mpeedosk/nupuvere/wiki/_UC9) V
 * [Use case 10: Resetting the annual leader board](https://github.com/mpeedosk/nupuvere/wiki/_UC10) V
 * [Use case 11: Beholding the leader board view (as admin)](https://github.com/mpeedosk/nupuvere/wiki/_UC11) V
 * [Use case 12: Solving a chosen exercise [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC12)
