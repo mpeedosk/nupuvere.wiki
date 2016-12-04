@@ -21,5 +21,5 @@ _Note: (Under primary actor category in each use case) By admin we mean moderato
 * [Use case 19: Beholding the leader board view (as user)](https://github.com/mpeedosk/nupuvere/wiki/_UC19)
 * [Use case 20: Changing categories' order [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC20)
 * [Use case 21: Beholding the exercises information view [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC21)
-
+* [Use case 22: Changing admin account information](https://github.com/mpeedosk/nupuvere/wiki/_UC22)
 
