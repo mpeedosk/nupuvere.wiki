@@ -1,4 +1,4 @@
-_Note: (Under primary actor category in each use case) By regular admin we mean moderator and by super admin we mean administrator!_
+_Note: (Under primary actor category in each use case) By admin we mean moderator and by super admin we mean administrator!_
 
 * [Use case 1: User chooses an exercise to be solved [core]](_UC1)
 * [Use case 2: Registered user sees which exercises he has solved](_UC2) V
