@@ -27,10 +27,6 @@
 * Admin can from now on reset annual leaderboard
 * Admin can delete users
 
-
-**Known bugs:**  
-* TODO
-
 ## Version 0.3 - 3rd iteration
 
 **New features:**
