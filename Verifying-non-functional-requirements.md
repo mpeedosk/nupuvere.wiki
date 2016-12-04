@@ -9,5 +9,7 @@ Google Chrome version 49.0.2623.75 (64-bit) and above, Mozilla Firefox version 5
 ###Usability
 3. All exercises are accessible with no more than 3 clicks
   - System was tested manually
+    - Exercises are accessible with 2 clicks from pages with menu
+    - From registration page and admin page it takes 1 click to access page with menu
 5. When user views the answer for an exercise, it displays "You cannot receive points..." message only if the user has not solved the exercise before and the user has not  already seen the answer.
   - System was tested manually
