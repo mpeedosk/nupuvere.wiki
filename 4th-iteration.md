@@ -1,5 +1,8 @@
 * [Application](https://github.com/mpeedosk/nupuvere/wiki/Application)
 * [Automated tests](https://github.com/mpeedosk/nupuvere/wiki/Automated-tests)
+* [Use cases](https://github.com/mpeedosk/nupuvere/wiki/_Use%20cases)
+* [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
+* [Non functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Non-functional%20requirements)
 * [Verifying non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/Verifying-non-functional-requirements)
 * [Continuous integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
 * [Release notes](https://github.com/mpeedosk/nupuvere/wiki/Release-notes)
