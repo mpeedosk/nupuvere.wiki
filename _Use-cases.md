@@ -12,7 +12,7 @@
 * [Use case 12: Solving a chosen exercise [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC12)
 * [Use case 13: Skipping a chosen exercise [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC13)
 * [Use case 14: Searching for the specific exercise using search engine](https://github.com/mpeedosk/nupuvere/wiki/_UC14) V
-* [Use case 15: Password renewal](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
+* [Use case 15: Password renewal](https://github.com/mpeedosk/nupuvere/wiki/_UC15) V
 * [Use case 16: Adding new categories [core]](https://github.com/mpeedosk/nupuvere/wiki/_UC16)
 * [Use case 17: Making a hidden exercise visible](https://github.com/mpeedosk/nupuvere/wiki/_UC17) V
 * [Use case 18: Deleting an existing admin account](https://github.com/mpeedosk/nupuvere/wiki/_UC18)
