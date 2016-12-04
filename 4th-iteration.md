@@ -1,4 +1,3 @@
-* [Application](https://github.com/mpeedosk/nupuvere/wiki/Application)
 * [Automated tests](https://github.com/mpeedosk/nupuvere/wiki/Automated-tests)
 * [Use cases](https://github.com/mpeedosk/nupuvere/wiki/_Use%20cases)
 * [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
