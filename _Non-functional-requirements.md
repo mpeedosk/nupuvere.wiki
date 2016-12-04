@@ -24,9 +24,6 @@
 4. The system should encouragingly inform the user when a wrong answer is submitted
   - At the end of monitoring sampel users they fill questionnaire about usability and satisfaction
 5. The system should give feedback when (Questionnaire about usability and satisfaction which is filled by sample users and sample administrators):
-  - Hint button is clicked (displays hints)
-  - Answer button is clicked (Should warn before showing answer that exercise will not give points if answer is checked)
-  - Answer is checked (Should say that points are not given for this exercise) 
   - Any button is clicked (Shows visual animation so user understands that button is clicked and user has control)
   - Mouse is hovered over webpage logo (Logo animation)
   - Mouse is hovered over menu categories (Menu animation)
