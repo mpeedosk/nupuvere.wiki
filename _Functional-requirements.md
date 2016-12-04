@@ -1,3 +1,6 @@
+_NB! Super admins can do the same functionalities as admins unless specifically told otherwise!_
+*Bonus requirement, implemented if enough time
+
 1. Admin has to be able to enter new exercises to the system [(UC3)](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
   1. Allowed exercise types:
     - Textual exercises or numeric exercises
@@ -108,5 +111,3 @@
   - Admin clicks "Apply changes" button
   - Admin hovers over admin page list elements
   - Admin hovers over admin page menu categories
-
-*Bonus requirement, implemented if enough time
