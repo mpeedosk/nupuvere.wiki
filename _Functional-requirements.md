@@ -100,5 +100,13 @@
 22. System must allow users and admins to renew their passwords if they are unable to log in [(UC15)](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
 23. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
 24. Admin has to be able to choose homepage pictures
+25. The system has to give feedback when (Questionnaire about usability and satisfaction which is filled by sample users and sample administrators):
+  - Any button is clicked (Shows visual animation so user understands that button is clicked and user has control)
+  - Mouse is hovered over webpage logo (Logo animation)
+  - Mouse is hovered over menu categories (Menu animation)
+  - Help button (?) is clicked (System should provide helpful information)
+  - Admin clicks "Apply changes" button
+  - Admin hovers over admin page list elements
+  - Admin hovers over admin page menu categories
 
 *Bonus requirement, implemented if enough time
