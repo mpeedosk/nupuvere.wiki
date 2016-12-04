@@ -23,6 +23,7 @@
     - hints (additional resources)
     - solution
     - author
+  8. Exercises can have a licence (CC) added to it if necessary.
 2. Admin has to be able to update existing exercises [(UC4)](https://github.com/mpeedosk/nupuvere/wiki/_UC4)
   1. Following items can be updated in the exercise:
     - Content
