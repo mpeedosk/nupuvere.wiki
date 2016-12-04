@@ -4,6 +4,7 @@ Currently there are 2 test files: [ExerciseTest.php](https://github.com/mpeedosk
 
 # Iteration 4
 The automated tests cover all the core use cases (as described in [iteration 3 release notes](https://github.com/mpeedosk/nupuvere/wiki/Release-notes#version-03---3rd-iteration))
+
 In addition, the tests cover the following use cases.
  - [Use case 7:](https://github.com/mpeedosk/nupuvere/wiki/_UC7) Hiding an existing exercise
  - [Use case 14:](https://github.com/mpeedosk/nupuvere/wiki/_UC14) Searching for the specific exercise using search
