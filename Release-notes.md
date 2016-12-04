@@ -1,6 +1,24 @@
 ## Version 0.4 - 4th iteration
-_TODO: Release notes. Release notes for the iteration are present. Reading the requirements gives input for testing the application - from the requirements it is clear what has been added or modified to the application since the last release and what bugs are fixed. If delivered functionality contains known bugs, those issues are highlighted in release notes._
 
+**New features:**
+* Core functionality:
+  - [Use case 2:](https://github.com/mpeedosk/nupuvere/wiki/_UC2) Registered user sees which exercises he has solved
+  - [Use case 6:](https://github.com/mpeedosk/nupuvere/wiki/_UC6) Logging in to the webpage
+  - [Use case 7:](https://github.com/mpeedosk/nupuvere/wiki/_UC7) Hiding an existing exercise
+  - [Use case 8:](https://github.com/mpeedosk/nupuvere/wiki/_UC8) Creating a new admin account
+  - [Use case 9:](https://github.com/mpeedosk/nupuvere/wiki/_UC9) Creating a new user account
+  - [Use case 10:](https://github.com/mpeedosk/nupuvere/wiki/_UC10) Resetting the annual leader board
+  - [Use case 11:](https://github.com/mpeedosk/nupuvere/wiki/_UC11) Beholding the leader board view
+  - [Use case 14:](https://github.com/mpeedosk/nupuvere/wiki/_UC14) Searching for the specific exercise using search 
+  - [Use case 15:](https://github.com/mpeedosk/nupuvere/wiki/_UC15) Password renewal
+  - [Use case 17:](https://github.com/mpeedosk/nupuvere/wiki/_UC17) Making a hidden exercise visible
+  - [Use case 18:](https://github.com/mpeedosk/nupuvere/wiki/_UC18) Deleting an existing admin account 
+  - [Use case 19:](https://github.com/mpeedosk/nupuvere/wiki/_UC19) Beholding the leader board view (as user)
+
+* something else TODO
+
+**Known bugs:**  
+* TODO
 
 ## Version 0.3 - 3rd iteration
 
