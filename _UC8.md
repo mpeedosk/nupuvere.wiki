@@ -15,11 +15,14 @@ Super admin
 2. System displays the administrators view
 [mockup]
 (https://nupuvere.mybalsamiq.com/mockups/4997512.png?key=2ecd5ca2657398da611d0502eaa242c8dbd8ce00)
-3. User enters the following information to the corresponding insertion fields:
+3. User chooses to create a new admin account
+4. User enters the following information to the corresponding insertion fields:
   * Username
+  * Full name
   * Email address
   * Password
   * Retyped password
+  * Role
 [mockup]
 (https://nupuvere.mybalsamiq.com/mockups/4997783.png?key=1e6215d45d7a94246a9724f53e9f1bbab70f5c1d)
 4. User creates the new account
