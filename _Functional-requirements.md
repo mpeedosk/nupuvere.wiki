@@ -95,6 +95,7 @@
   2. How many times each exercise has been solved incorrectly
   3. How many attempts have made to solve the exercise
 21. Admin has to be able to export exercise content in XLS format
+  - Admin can import existing exercises in the XLS format *
 22. System must allow users and admins to renew their passwords if they are unable to log in [(UC15)](https://github.com/mpeedosk/nupuvere/wiki/_UC15)
 23. Admin has to be able to add new exercise categories to the system and choose their order ([UC16](https://github.com/mpeedosk/nupuvere/wiki/_UC16), [UC20](https://github.com/mpeedosk/nupuvere/wiki/_UC20))<br>
 24. Admin has to be able to choose homepage pictures
