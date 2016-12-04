@@ -13,6 +13,7 @@
   - [Use case 17:](https://github.com/mpeedosk/nupuvere/wiki/_UC17) Making a hidden exercise visible
   - [Use case 18:](https://github.com/mpeedosk/nupuvere/wiki/_UC18) Deleting an existing admin account 
   - [Use case 19:](https://github.com/mpeedosk/nupuvere/wiki/_UC19) Beholding the leader board view (as user)
+  - [Use case 22:](https://github.com/mpeedosk/nupuvere/wiki/_UC22) Changing admin account information
 * Appropriate pop-up messages in Estonian
 * Admin can from now on change main page logo picture
 * Admin can from now on change contact information on main page
