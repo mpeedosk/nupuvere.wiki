@@ -20,3 +20,9 @@
 **3. November**- 12.00
 * 1h 30min
 * [Report](https://drive.google.com/file/d/0B9Onh3nyEGnaMUFreGQ3Y1dzV00/view?usp=sharing)
+
+**17. November**- 12.00
+* 1h 
+
+**30. November**- 12.00
+* 1h 40min
