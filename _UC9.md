@@ -25,8 +25,8 @@ f) Retyped password<br>
 4. System validates user’s data
 5. User clicks on the sign me up button [mockup]
 (https://nupuvere.mybalsamiq.com/mockups/4997442.png?key=f3d29ca8d88a1a2c5f712a48a407601aa12a3f74)
-6. System saves user’s data and notifies about the successful action
-7. User is logged in and redirected to home page [mockup]
+6. System saves user’s data
+7. User is logged in and redirected to home page and a greeting message is displayed[mockup] 
 (https://nupuvere.mybalsamiq.com/mockups/4996511.png?key=18b122570130c5127f14151459cdcf92ff2e02c9)
 
 
