@@ -54,8 +54,10 @@
 
 # Reliability
 1. Default field length limit is 255 characters.
-2. Exercise title can be at most 37 characters. In the age group view it the title exceeds 25 characters, the ending will be replace with "...". For the exercise view, the side menu title length limit is 11 characters.
+2. Exercise title can be at most 37 characters. In the age group view if the title exceeds 25 characters the ending will be replace with "...". For the exercise view the side menu title length limit is 11 characters.
 3. Category name can be at most 14 characters to ensure it will fit in the allocated space.
+4. Username lenght limit is 20 characters.
+5. Password must be at least 6 characters in length
 4. The system should give feedback when :
   - User tries to upload a file over 5MB
   - User tries to upload a file in the wrong format
