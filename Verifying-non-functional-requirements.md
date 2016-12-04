@@ -8,5 +8,11 @@ Verifying non-functional requirements'. You demonstrate how you performed verifi
 3. The system supports the latest version of the most common browsers Chrome and Firefox
   - System was tested with newest versions of common browsers: 
 Google Chrome version 49.0.2623.75 (64-bit) and above, Mozilla Firefox version 50.0 and above
+4. The system has basic keyboard support, i.e. submitting question answers with enter key, switching between different text boxes with tab key
+  - Manually tested the system
 
 ###Usability
+3. All exercises are accessible with no more than 3 clicks
+  - System was tested manually
+5. When user views the answer for an exercise, it displays "You cannot receive points..." message only if the user has not solved the exercise before and the user has not  already seen the answer.
+  - System was tested manually
