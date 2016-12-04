@@ -1,4 +1,4 @@
-_NB! Super admins can do the same functionalities as admins unless specifically told otherwise!_
+_NB! Super admins can do the same functionalities like admins unless specifically told otherwise!_
 *Bonus requirement, implemented if enough time
 
 1. Admin has to be able to enter new exercises to the system [(UC3)](https://github.com/mpeedosk/nupuvere/wiki/_UC3)
