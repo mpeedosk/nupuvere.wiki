@@ -25,7 +25,6 @@
   - At the end of monitoring sampel users they fill questionnaire about usability and satisfaction
 5. When user views the answer for an exercise, it should display "You cannot receive points..." message only if the user has not solved the exercise before and the user has not  already seen the answer.
 6. If the exercise does not have a solution, the solution box should not be displayed.
-7. In the exercise view, the side menu should display 4 previous, the current exercisse and 4 next exercises (if exists)
 8. The exercise side menu should not be displayed on mobile and tablet
 
 # Availability
