@@ -27,6 +27,8 @@
 * Admin can from now on import and export excersises from database as .xls file
 * Admin can from now on reset annual leaderboard
 * Admin can delete users
+* All known bugs have been fixed
+
 
 ## Version 0.3 - 3rd iteration
 
