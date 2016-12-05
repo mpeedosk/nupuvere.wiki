@@ -78,6 +78,48 @@ Exercise view after pushing the next button, on the side menu we can see that we
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/18i.PNG)<br/>
 20. FR 19. All users can use the search functionallity<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/19.PNG)<br/>
-21. FR 19. All users can use the search functionallity<br/>
+21. FR 21. Export is functional and and after clicking the button, we are told to please wait. The download will automatically begin once the system is finished processing<br/>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/21.PNG)<br/>
+We can see that the browser has finished downloading.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/21i.PNG)<br/>
+Import works the same way, but instead of downloading something, you upload the file to the system.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/21ii.PNG)<br/>
+22. FR 22. Password can be reset by pressing "Forgot password" link on the front page.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22.PNG)<br/>
+After entering your e-mail, the system will send you a mail.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22i.PNG)<br/>
+After clicking the link in the mail, the system redirects to a page, where you can enter a new password.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22ii.PNG)<br/>
+After entering new credentials, it is possible to log in with them.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22iii.PNG)<br/>
+23. FR 23. Adding new categories is working.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23.PNG)<br/>
+After clicking the "Add new" button, the page is refreshed and a success message is displayed.</br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23i.PNG)<br/>
+We can see that the new category is in the last position.<br/>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23ii.PNG)<br/>
+Changing the order of categories works as well (Matemaatika ja Keemia)<br/>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23iv.PNG)<br/>
+On the main page we can see as well that they have changed.<br/>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23v.PNG)<br/>
+24. FR 24. Administrator can choose which image to change by clicking on the current image.<br/>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/24.PNG)<br/>
+After choosing an image and clicking the "Update" button, we can see that the second image has changed.<br/>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/24i.PNG)<br/>
+The image has changed on the main page as well.<br/>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/24ii.PNG)<br/>
+25. FR 25. The system gives feedback.<br/>
+Button before it has been clicked </br>
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25.PNG)<br/>
+Button after it has been clicked and indicating that it's loading.
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25i.PNG)<br/>
+Menu works by hovering
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25ii.PNG)<br/>
+Help buttons indicating that they can be clicked for more information.
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25iv.PNG)<br/>
+Popup after help button has been clicked.
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25iv.PNG)<br/>
+Hover message is correctly displayed
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25vi.PNG)<br/>
 
 
