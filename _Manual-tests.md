@@ -1,3 +1,6 @@
+## Manual testing
+### All the functional requirements have been tested and work with the current build.
+
 1. FR 1.i. & 1.iii. Admin can add following exercises to the system.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/1i.PNG)<br/>
 One of each exercise has been added.<br/>
@@ -56,17 +59,17 @@ Registered user screen before submitting the answer<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15.PNG)<br/>
 i. After answering, we can see that the points have increased by 1<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15i.PNG)<br/>
-ii. We can look at the hint, points don't change.</br>
+ii. We can look at the hint, points don't change.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15ii.PNG)<br/>
-iii. The solution is also visible after answering.</br>
+iii. The solution is also visible after answering.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15iii.PNG)<br/>
-iv. When entering an incorrect answer, a message is shown.</br>
+iv. When entering an incorrect answer, a message is shown.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15iv.PNG)<br/>
-v. The user can click the button to display the correct answer.</br>
+v. The user can click the button to display the correct answer.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15v.PNG)<br/>
-v. A message is displayed indicating that points cannot be gotten from this exercise anymore.</br>
+v. A message is displayed indicating that points cannot be gotten from this exercise anymore.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15v2.PNG)<br/>
-vi. System is case insensitive and ignores spaces.</br>
+vi. System is case insensitive and ignores spaces.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/15vi.PNG)<br/>
 17. FR 16. Solved exercises are displayed in green.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/16.PNG)<br/>
@@ -74,27 +77,27 @@ vi. System is case insensitive and ignores spaces.</br>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/17.PNG)<br/>
 19. FR 18. Exercise view before pushing the "next" button.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/18.PNG)<br/>
-Exercise view after pushing the next button, on the side menu we can see that we are on the next exercise.
+Exercise view after pushing the next button, on the side menu we can see that we are on the next exercise.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/18i.PNG)<br/>
 20. FR 19. All users can use the search functionallity<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/19.PNG)<br/>
 21. FR 21. Export is functional and and after clicking the button, we are told to please wait. The download will automatically begin once the system is finished processing<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/21.PNG)<br/>
-We can see that the browser has finished downloading.</br>
+We can see that the browser has finished downloading.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/21i.PNG)<br/>
-Import works the same way, but instead of downloading something, you upload the file to the system.</br>
+Import works the same way, but instead of downloading something, you upload the file to the system.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/21ii.PNG)<br/>
-22. FR 22. Password can be reset by pressing "Forgot password" link on the front page.</br>
+22. FR 22. Password can be reset by pressing "Forgot password" link on the front page.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22.PNG)<br/>
-After entering your e-mail, the system will send you a mail.</br>
+After entering your e-mail, the system will send you a mail.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22i.PNG)<br/>
-After clicking the link in the mail, the system redirects to a page, where you can enter a new password.</br>
+After clicking the link in the mail, the system redirects to a page, where you can enter a new password.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22ii.PNG)<br/>
-After entering new credentials, it is possible to log in with them.</br>
+After entering new credentials, it is possible to log in with them.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/22iii.PNG)<br/>
-23. FR 23. Adding new categories is working.</br>
+23. FR 23. Adding new categories is working.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23.PNG)<br/>
-After clicking the "Add new" button, the page is refreshed and a success message is displayed.</br>
+After clicking the "Add new" button, the page is refreshed and a success message is displayed.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23i.PNG)<br/>
 We can see that the new category is in the last position.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/23ii.PNG)<br/>
@@ -109,17 +112,15 @@ After choosing an image and clicking the "Update" button, we can see that the se
 The image has changed on the main page as well.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/24ii.PNG)<br/>
 25. FR 25. The system gives feedback.<br/>
-Button before it has been clicked </br>
+Button before it has been clicked <br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25.PNG)<br/>
-Button after it has been clicked and indicating that it's loading.
+Button after it has been clicked and indicating that it's loading.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25i.PNG)<br/>
-Menu works by hovering
+Menu works by hovering.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25ii.PNG)<br/>
-Help buttons indicating that they can be clicked for more information.
+Help buttons indicating that they can be clicked for more information.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25iv.PNG)<br/>
-Popup after help button has been clicked.
+Popup after help button has been clicked.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25iv.PNG)<br/>
-Hover message is correctly displayed
+Hover message is correctly displayed.<br/>
 ![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/manual/25vi.PNG)<br/>
-
-
