@@ -7,6 +7,16 @@ Some of the performance testing was done under a load of 50 active virtual users
   - To ensure browser compatibility of the website we developed front-end with different vendors in mind: that means fallbacks for javascript and css. To make sure everything works as intended we tested the core use cases in both browsers, after that we proceeded with testing rest of the use cases. Since no problems occurred we can confirm that the website supports Mozilla Firefox and Google Chrome. We also tested Internet Explorer and Microsoft Edge and found that the functionality works but there are some minor cosmetic differences(e.g. svg loader icon does not spin).
   - The functionality was tested on Google Chrome version 49.0.2623.75 (64-bit), Mozilla Firefox version 50.0 (64-bit), Microsoft Edge 39.14931.1000.0, Internet Explorer version 11.1000.14931.0
 
+Front Page on Google Chrome
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/chrome.PNG)
+Front Page on Mozilla Firefox
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/firefox.PNG)
+Front Page on Microsoft Edge
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/edge.PNG)
+Front Page on Internet Explorer 11
+![](https://raw.githubusercontent.com/mpeedosk/nupuvere/master/testing/ie.PNG)
+
+
 **The system has basic keyboard support, i.e. submitting question answers with enter key, switching between different text boxes with tab key**
   - Every input field was tested using both tab end enter. In all cases the output was as intended, when the field is the last field in the form, pressing enter will submit it, otherwise enter will go to the next field. Tab key will always go to the next field or back to start.
 
