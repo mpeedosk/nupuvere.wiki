@@ -4,7 +4,7 @@
 * [Use cases](https://github.com/mpeedosk/nupuvere/wiki/_Use%20cases)
 * [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
 * [Non functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Non-functional%20requirements)
-* [Verifying non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/Verifying-non-functional-requirements)
+* [Verifying non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Verifying-non-functional-requirements)
 * [Continuous integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
 * [Release notes](https://github.com/mpeedosk/nupuvere/wiki/Release-notes)
 * [Response to the review](https://github.com/mpeedosk/nupuvere/wiki/Response-to-the-review)
