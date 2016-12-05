@@ -1,5 +1,6 @@
 * [Build process and deployment](https://github.com/mpeedosk/nupuvere/blob/master/README.md)
 * [Automated tests](https://github.com/mpeedosk/nupuvere/wiki/_Automated%20tests)
+* [Manual tests](https://github.com/mpeedosk/nupuvere/wiki/_Manual%20tests)
 * [Continuous Integration](https://github.com/mpeedosk/nupuvere/wiki/_CI)
 * [Use cases](https://github.com/mpeedosk/nupuvere/wiki/_Use%20cases)
 * [Functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements)
