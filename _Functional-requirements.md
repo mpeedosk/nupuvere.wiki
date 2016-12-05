@@ -70,7 +70,7 @@ _NB! Super admins can do the same functionalities like admins unless specificall
   2. System has to display the right answer to the user after he has solved the exercise correctly
   3. In a case when the answer was incorrect or left empty, system has to display the following notification to the user:
     - Try Again
-  4. In a case when user has solved the exercise incorrectly he will have an option to look at the correct answer
+  4. The user has an option to look at the correct answer
     - If user chooses to look at the correct answer he will be unable to receive a point for that exercise from then on
   5. The system should ignore spaces and be case insensitive when comparing the answers
 16. Registered user should see which exercises he has already solved ([UC2](https://github.com/mpeedosk/nupuvere/wiki/_UC2))
