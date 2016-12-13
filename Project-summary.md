@@ -10,9 +10,4 @@ Design solution was also a combination of the visions from both sides. We tried 
 
 Making **reports of the meetings** was very useful, because there were times where seemingly simple and small details were very important. Our work process was much faster and clearer thanks to the reports. Having communication channel via **Skype** helped on occasions where we missed something from the report or we came across totally new and urgent problem. We also took notes of **suggestions from our mentor**. That's how we solved many problems before they appeared.
 
-
-funktsinaalsused selgemalt kirja, muidu endal raskem pärast.
-nonfunnctional kirja selliselt, et oleks mõõdetav normaalselt. muidu endal raskem pärast
-muidu oli kõik timm ja arusaadav.
-
-
+We learned that functional requirements and non-functional requirements **must be extremely detailed**, otherwise there must be done a lot of more work than needed.
