@@ -8,6 +8,8 @@
 
 * [4th iteration] (https://github.com/mpeedosk/nupuvere/wiki/4th-iteration) `5 December`
 
+* [Project summary] (https://github.com/mpeedosk/nupuvere/wiki/Project-summary) `14 December`
+
 **Other deadlines**
 
 * Intermediate demo day `19 October`
