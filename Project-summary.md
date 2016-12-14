@@ -1,8 +1,9 @@
 We have repeatedly analysed the lifecycle of the system during the developement. In 4th iteration we did [manual tests](https://github.com/mpeedosk/nupuvere/wiki/_Manual%20tests) and also [verified non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Verifying-non-functional-requirements). We confirm that our system works as it is stated in the [functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Functional%20requirements) and in [non-functional requirements](https://github.com/mpeedosk/nupuvere/wiki/_Non-functional%20requirements).
 
-**Flashback** *Note: words in bold are considered as keywords which would describe important points of the last three months work.*
+**Flashback**<br>
+*Note: words in bold are considered as keywords which describe important points of the work of last three months.*
 
-We are extremely happy that our cooperation with our client worked very well from the start. Ofcourse both sides were very ambitious firstly, but we managed to clear our heads and make a reasonable workplan. But still our and clients expectations were too high. We should have filtered out the main tasks of the system **more faster** and concentrate only on the core functionalities. There were problems and questions which weren't important and only slowed down the process.
+We are extremely happy that our cooperation with our client worked very well from the start. We **arranged** eight **meetings**, in total 8 hours and 4 minutes. Ofcourse both sides were very ambitious firstly, but we managed to clear our heads and make a reasonable workplan. But still our and clients expectations were too high. We should have filtered out the main tasks of the system **more faster** and concentrate only on the core functionalities. There were problems and questions which weren't important and only slowed down the process.
 
 Creation of menu structure seemed like an easy step at first, but it took **far more time and discussion** than we thought to reach to the final and intuitive form ([Use case 1](https://github.com/mpeedosk/nupuvere/wiki/_UC1)). **We combined** client vision and our vison in the menu creation and the outcome suited well. So briefly what triggered the changes was that we wanted a beautiful and intuitive menu structure.
 
