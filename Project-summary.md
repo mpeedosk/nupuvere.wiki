@@ -12,3 +12,7 @@ Design solution was also a combination of the visions from both sides. We tried 
 Making **reports of the meetings** was very useful, because there were times where seemingly simple and small details were very important. Our work process was much faster and clearer thanks to the reports. Having communication channel via **Skype** helped on occasions where we missed something from the report or we came across totally new and urgent problem. We also took notes of **suggestions from our mentor**. That's how we solved many problems before they appeared.
 
 We learned that functional requirements and non-functional requirements **must be extremely detailed**, otherwise there must be done a lot of more work than needed.
+
+**Client's opinion**
+
+Trough the work process we had mindset that the system will be take into use and will be used by real users. During the 3rd iteration meetings client was already very eager to publish the system in the future. Now when the course is almost done, client's wishes haven't changed and the system will be taken into use. We did also discuss about the help we can provide after the course to make introduction of the system smoother.
