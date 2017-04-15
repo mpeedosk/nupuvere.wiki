@@ -1,4 +1,4 @@
-* [Project vision](_Project vision)
+* [Project vision](https://github.com/mpeedosk/nupuvere/wiki/_Project%20vision)
 * [Functional requirements](_Functional requirements)
 * [Non-functional requirements](_Non-functional requirements)
 * [Project plan](_Project plan)
